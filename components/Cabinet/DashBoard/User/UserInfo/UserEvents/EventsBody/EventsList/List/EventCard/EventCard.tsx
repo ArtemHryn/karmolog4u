@@ -28,7 +28,6 @@ const EventCard = ({ card }: EventCardProps) => {
           <Image src={card.cover} alt={card.name} width={292} height={206} className={styles.img} />
         )}
         <div className={styles.name_wrapper}>
-          <p className={styles.type}>Терапевтичний ефір</p>
           <p className={styles.name}>{card.name}</p>
         </div>
         {isDesktop && <Button />}

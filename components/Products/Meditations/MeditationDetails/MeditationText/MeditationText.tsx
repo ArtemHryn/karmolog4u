@@ -2,7 +2,14 @@ import { useLocale } from 'next-intl';
 import TitleNoStyles from '@/components/Common/TitleNoStyles/TitleNoStyles';
 import PaymentSection from './PaymentSection/PaymentSection';
 import HowToGetIt from './HowToGetIt/HowToGetIt';
-import { CLOSED_MEDITATIONS, TRAINING, WEBINARS } from '@/helper/consts';
+import {
+  BOOKS,
+  CLOSED_MEDITATIONS,
+  GUIDES,
+  OTHER_GUIDES,
+  TRAINING,
+  WEBINARS,
+} from '@/helper/consts';
 
 import styles from './MeditationText.module.scss';
 import DetailsDescription from './DetailsDescription/DetailsDescription';
@@ -44,7 +51,9 @@ const MeditationText = ({
         ) : (
           <p className={styles.text}>{description[locale]}</p>
         ))}
-      {[CLOSED_MEDITATIONS, WEBINARS, TRAINING].includes(category) && <HowToGetIt />}
+      {[CLOSED_MEDITATIONS, WEBINARS, TRAINING, GUIDES, OTHER_GUIDES, BOOKS].includes(category) && (
+        <HowToGetIt />
+      )}
       {detailsDescription && <DetailsDescription detailsDescription={detailsDescription} />}
     </div>
   );

@@ -9,7 +9,7 @@ import 'swiper/css';
 
 const courses = [
   {
-    name: 'САМ СОБІ КАРМОЛОГ',
+    name: 'КОНСУЛЬТАНТСЬКИЙ',
     mobImg: '/assets/images/consultingCourse/About.webp',
     tableImg: '/assets/images/consultingCourse/about_desc.webp',
     about: [
@@ -28,8 +28,7 @@ const courses = [
     link: '/karmologist-himself',
   },
   {
-    name: 'КОНСУЛЬТАНТСЬКИЙ',
-
+    name: 'САМ СОБІ КАРМОЛОГ',
     mobImg: '/assets/images/therapySessions/session-insight-desk.webp',
     tableImg: '/assets/images/therapySessions/session-insight-desk.webp',
     about: [

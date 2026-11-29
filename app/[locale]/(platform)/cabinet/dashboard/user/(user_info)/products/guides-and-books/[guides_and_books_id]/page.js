@@ -3,6 +3,7 @@ import { getServerSession } from 'next-auth';
 import DetailedProduct from '@/components/Cabinet/DashBoard/User/UserInfo/Products/DetailedProduct/DetailedProduct';
 import { authOptions } from '@/lib/authOptions.js';
 import { notFound } from 'next/navigation';
+import ErrorLoading from '../../../../../../../../../../components/Cabinet/DashBoard/User/ErrorLoading/ErrorLoading';
 
 export const revalidate = 0;
 
@@ -35,8 +36,9 @@ const GuideAndBooksDetails = async ({ params }) => {
     if (!product) notFound();
     return <DetailedProduct product={product} token={accessToken} />;
   } catch (err) {
-    console.error('Помилка завантаження продукту:', err);
-    return notFound();
+    return (
+      <ErrorLoading title={'Помилка завантаження списка продукту!'} er={err.message || undefined} />
+    );
   }
 };
 

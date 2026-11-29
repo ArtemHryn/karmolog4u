@@ -8,7 +8,7 @@ const Button = () => {
   return (
     <>
       <button type="button" onClick={() => setShowModal(true)} className={`${styles.button}`}>
-        Подати заявку для участі
+        Приєднатись до події
       </button>
       {showModal && (
         <SimpleModalContainer setShowModal={setShowModal} showCenter>

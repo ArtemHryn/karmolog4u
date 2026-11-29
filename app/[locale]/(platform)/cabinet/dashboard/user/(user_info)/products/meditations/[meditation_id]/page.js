@@ -2,6 +2,7 @@ import { base_url } from '@/helper/consts';
 import { getServerSession } from 'next-auth';
 import DetailedProduct from '@/components/Cabinet/DashBoard/User/UserInfo/Products/DetailedProduct/DetailedProduct';
 import { authOptions } from '@/lib/authOptions.js';
+import ErrorLoading from '../../../../../../../../../../components/Cabinet/DashBoard/User/ErrorLoading/ErrorLoading';
 import { notFound } from 'next/navigation';
 
 export const revalidate = 0;
@@ -36,8 +37,9 @@ const MeditationDetails = async ({ params }) => {
 
     return <DetailedProduct product={product} token={accessToken} />;
   } catch (err) {
-    console.error('Помилка завантаження продукту:', err);
-    return notFound();
+    return (
+      <ErrorLoading title={'Помилка завантаження списка продукту!'} er={err.message || undefined} />
+    );
   }
 };
 

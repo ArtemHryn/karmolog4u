@@ -67,7 +67,7 @@ const Cover = ({ video, link, cover, name }: CoverProps) => {
         )}
         {!!video?.video && !!link && (
           <Link
-            href={`https://www.youtube.com/watch?v=${video.video}&list=${video.playlist}`}
+            href={`${link}`}
             target="_blank"
             rel="noopener noreferrer"
             className={styles.redirect_link}
