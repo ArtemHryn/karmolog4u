@@ -44,7 +44,7 @@ const ProfilePhoto = () => {
           )}
           <input
             type="file"
-            accept="image/png, image/wepb, image/jpeg"
+            accept="image/png, image/webp, image/jpeg"
             hidden
             {...register('cover', { onChange: handleFileChange })}
           />

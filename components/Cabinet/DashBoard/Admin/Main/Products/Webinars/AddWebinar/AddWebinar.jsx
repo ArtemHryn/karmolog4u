@@ -132,7 +132,7 @@ const AddWebinar = ({ edit }) => {
       discount,
       end_date,
       start_date,
-      isMarkdown,
+      isMarkdown = false,
       link,
     } = data;
     if (!getValues('category')) {

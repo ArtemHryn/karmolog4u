@@ -26,7 +26,9 @@ const useEventRange = (checked: string, dates: Nullable<Date[]>): Range => {
       }
       case 'month': {
         const from = new Date();
-        const to = new Date(now.getFullYear(), now.getMonth() + 1, 0);
+        const to = new Date(now);
+
+        to.setMonth(to.getMonth() + 1);
         to.setHours(23, 59, 59, 999);
         return { from, to };
       }
