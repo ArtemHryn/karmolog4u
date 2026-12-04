@@ -2,17 +2,20 @@ import { ReactNode } from 'react';
 
 import { web_site } from '@/helper/consts';
 
-export async function generateMetadata() {
+export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
+  const { locale } = await params;
+
   return {
     metadataBase: new URL(web_site),
     title: 'Вхід в особистий кабінет',
     description: 'Вхід в особистий кабінет',
 
     alternates: {
-      canonical: '/',
+      canonical: `/${locale}`,
       languages: {
-        'uk-UA': `/uk`,
-        'ru-Ru': '/ru',
+        'uk-UA': '/uk',
+        'ru-RU': '/ru',
+        'x-default': '/uk',
       },
     },
     openGraph: {

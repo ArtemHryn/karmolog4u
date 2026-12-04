@@ -1,25 +1,23 @@
-import { Open_Sans, Unbounded, Inter } from 'next/font/google';
+import localFont from 'next/font/local';
 import './globals.scss';
 import { NextIntlClientProvider } from 'next-intl';
 import { getLocale, getMessages } from 'next-intl/server';
 import SessionProviderWrapper from '@/components/Common/Providers/SessionProvider';
 
-export const open_Sans = Open_Sans({
-  subsets: ['cyrillic'],
+export const open_Sans = localFont({
+  src: '../../public/fonts/OpenSans[wdth,wght].ttf',
   variable: '--font-open_sans',
-  weight: ['700', '600', '500', '400'],
   adjustFontFallback: false,
 });
-export const unbounded = Unbounded({
-  subsets: ['cyrillic'],
+export const unbounded = localFont({
+  src: '../../public/fonts/Unbounded[wght].ttf',
   variable: '--font-unbounded',
-  weight: ['700', '600', '500', '400'],
   adjustFontFallback: false,
 });
 
-export const inter = Inter({
-  subsets: ['cyrillic', 'latin'],
-  weight: ['300', '400', '500', '600', '700'],
+export const inter = localFont({
+  src: '../../public/fonts/Inter[opsz,wght].ttf',
+  weight: '300 700',
   adjustFontFallback: false,
 });
 
