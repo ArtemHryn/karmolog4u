@@ -15,11 +15,11 @@ export async function generateMetadata({ params }) {
     description: t('description'),
 
     alternates: {
-      canonical: `/${locale}`,
+      canonical: `/${locale}/calculator/matrix-of-soul`,
       languages: {
-        'uk-UA': '/uk',
-        'ru-RU': '/ru',
-        'x-default': '/uk',
+        'uk-UA': '/uk/calculator/matrix-of-soul',
+        'ru-RU': '/ru/calculator/matrix-of-soul',
+        'x-default': '/uk/calculator/matrix-of-soul',
       },
     },
     openGraph: {

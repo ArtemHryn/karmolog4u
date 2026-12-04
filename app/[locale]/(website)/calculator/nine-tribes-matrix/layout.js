@@ -15,11 +15,11 @@ export async function generateMetadata({ params }) {
     description: t('description'),
 
     alternates: {
-      canonical: `/${locale}`,
+      canonical: `/${locale}/calculator/nine-tribes-matrix`,
       languages: {
-        'uk-UA': '/uk',
-        'ru-RU': '/ru',
-        'x-default': '/uk',
+        'uk-UA': '/uk/calculator/nine-tribes-matrix',
+        'ru-RU': '/ru/calculator/nine-tribes-matrix',
+        'x-default': '/uk/calculator/nine-tribes-matrix',
       },
     },
     openGraph: {

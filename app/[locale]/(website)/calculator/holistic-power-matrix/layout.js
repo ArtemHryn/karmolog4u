@@ -14,11 +14,11 @@ export async function generateMetadata({ params }) {
     description: t('description'),
 
     alternates: {
-      canonical: `/${locale}`,
+      canonical: `/${locale}/calculator/holistic-power-matrix`,
       languages: {
-        'uk-UA': '/uk',
-        'ru-RU': '/ru',
-        'x-default': '/uk',
+        'uk-UA': '/uk/calculator/holistic-power-matrix',
+        'ru-RU': '/ru/calculator/holistic-power-matrix',
+        'x-default': '/uk/calculator/holistic-power-matrix',
       },
     },
     openGraph: {

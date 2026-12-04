@@ -15,11 +15,11 @@ export async function generateMetadata({ params }) {
     description: t('description'),
 
     alternates: {
-      canonical: `/${locale}`,
+      canonical: `/${locale}/calculator/demon-matrix`,
       languages: {
-        'uk-UA': '/uk',
-        'ru-RU': '/ru',
-        'x-default': '/uk',
+        'uk-UA': '/uk/calculator/demon-matrix',
+        'ru-RU': '/ru/calculator/demon-matrix',
+        'x-default': '/uk/calculator/demon-matrix',
       },
     },
     openGraph: {

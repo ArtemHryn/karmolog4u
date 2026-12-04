@@ -9,6 +9,21 @@ import Container from '@/components/Common/Container/Container';
 
 import styles from './page.module.scss';
 
+export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
+  const { locale } = await params;
+
+  return {
+    alternates: {
+      canonical: `/${locale}/offer`,
+      languages: {
+        'uk-UA': '/uk/offer',
+        'ru-RU': '/ru/offer',
+        'x-default': '/uk/offer',
+      },
+    },
+  };
+}
+
 const OfferPage = () => {
   const locale = useLocale();
   const offer = locale === 'uk' ? offerDefinitionsUk : offerDefinitionsRU;

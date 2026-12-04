@@ -17,11 +17,11 @@ export async function generateMetadata({ params }) {
     description: t('description'),
 
     alternates: {
-      canonical: `/${locale}`,
+      canonical: `/${locale}/karmologist-himself`,
       languages: {
-        'uk-UA': '/uk',
-        'ru-RU': '/ru',
-        'x-default': '/uk',
+        'uk-UA': '/uk/karmologist-himself',
+        'ru-RU': '/ru/karmologist-himself',
+        'x-default': '/uk/karmologist-himself',
       },
     },
     openGraph: {

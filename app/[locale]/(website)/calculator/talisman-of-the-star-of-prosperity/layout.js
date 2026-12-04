@@ -15,11 +15,11 @@ export async function generateMetadata({ params }) {
     description: t('description'),
 
     alternates: {
-      canonical: `/${locale}`,
+      canonical: `/${locale}/calculator/talisman-of-the-star-of-prosperity`,
       languages: {
-        'uk-UA': '/uk',
-        'ru-RU': '/ru',
-        'x-default': '/uk',
+        'uk-UA': '/uk/calculator/talisman-of-the-star-of-prosperity',
+        'ru-RU': '/ru/calculator/talisman-of-the-star-of-prosperity',
+        'x-default': '/uk/calculator/talisman-of-the-star-of-prosperity',
       },
     },
     openGraph: {

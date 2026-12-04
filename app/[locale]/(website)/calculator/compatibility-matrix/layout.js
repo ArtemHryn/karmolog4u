@@ -15,11 +15,11 @@ export async function generateMetadata({ params }) {
     description: t('description'),
 
     alternates: {
-      canonical: `/${locale}`,
+      canonical: `/${locale}/calculator/compatibility-matrix`,
       languages: {
-        'uk-UA': '/uk',
-        'ru-RU': '/ru',
-        'x-default': '/uk',
+        'uk-UA': '/uk/calculator/compatibility-matrix',
+        'ru-RU': '/ru/calculator/compatibility-matrix',
+        'x-default': '/uk/calculator/compatibility-matrix',
       },
     },
     openGraph: {

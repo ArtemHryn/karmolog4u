@@ -12,11 +12,11 @@ export async function generateMetadata({ params }) {
     description: t('description'),
 
     alternates: {
-      canonical: `/${locale}`,
+      canonical: `/${locale}/therapy-sessions`,
       languages: {
-        'uk-UA': '/uk',
-        'ru-RU': '/ru',
-        'x-default': '/uk',
+        'uk-UA': '/uk/therapy-sessions',
+        'ru-RU': '/ru/therapy-sessions',
+        'x-default': '/uk/therapy-sessions',
       },
     },
     openGraph: {

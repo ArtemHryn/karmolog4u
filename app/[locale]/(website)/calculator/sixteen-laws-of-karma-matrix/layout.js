@@ -15,11 +15,11 @@ export async function generateMetadata({ params }) {
     description: t('description'),
 
     alternates: {
-      canonical: `/${locale}`,
+      canonical: `/${locale}/calculator/sixteen-laws-of-karma-matrix`,
       languages: {
-        'uk-UA': '/uk',
-        'ru-RU': '/ru',
-        'x-default': '/uk',
+        'uk-UA': '/uk/calculator/sixteen-laws-of-karma-matrix',
+        'ru-RU': '/ru/calculator/sixteen-laws-of-karma-matrix',
+        'x-default': '/uk/calculator/sixteen-laws-of-karma-matrix',
       },
     },
     openGraph: {

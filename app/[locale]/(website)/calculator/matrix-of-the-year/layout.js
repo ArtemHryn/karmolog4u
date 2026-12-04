@@ -15,11 +15,11 @@ export async function generateMetadata({ params }) {
     description: t('description'),
 
     alternates: {
-      canonical: `/${locale}`,
+      canonical: `/${locale}/calculator/matrix-of-the-year`,
       languages: {
-        'uk-UA': '/uk',
-        'ru-RU': '/ru',
-        'x-default': '/uk',
+        'uk-UA': '/uk/calculator/matrix-of-the-year',
+        'ru-RU': '/ru/calculator/matrix-of-the-year',
+        'x-default': '/uk/calculator/matrix-of-the-year',
       },
     },
     openGraph: {

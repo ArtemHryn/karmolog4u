@@ -14,11 +14,11 @@ export async function generateMetadata({ params }) {
     description: t('description'),
 
     alternates: {
-      canonical: `/${locale}`,
+      canonical: `/${locale}/calculator/internal-karma-matrix`,
       languages: {
-        'uk-UA': '/uk',
-        'ru-RU': '/ru',
-        'x-default': '/uk',
+        'uk-UA': '/uk/calculator/internal-karma-matrix',
+        'ru-RU': '/ru/calculator/internal-karma-matrix',
+        'x-default': '/uk/calculator/internal-karma-matrix',
       },
     },
     openGraph: {

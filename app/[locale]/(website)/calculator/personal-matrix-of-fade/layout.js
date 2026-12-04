@@ -15,11 +15,11 @@ export async function generateMetadata({ params }) {
     description: t('description'),
 
     alternates: {
-      canonical: `/${locale}`,
+      canonical: `/${locale}/calculator/personal-matrix-of-fade`,
       languages: {
-        'uk-UA': '/uk',
-        'ru-RU': '/ru',
-        'x-default': '/uk',
+        'uk-UA': '/uk/calculator/personal-matrix-of-fade',
+        'ru-RU': '/ru/calculator/personal-matrix-of-fade',
+        'x-default': '/uk/calculator/personal-matrix-of-fade',
       },
     },
     openGraph: {

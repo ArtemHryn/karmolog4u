@@ -15,11 +15,11 @@ export async function generateMetadata({ params }) {
     description: t('description'),
 
     alternates: {
-      canonical: `/${locale}`,
+      canonical: `/${locale}/offline-meetings/public-speeches`,
       languages: {
-        'uk-UA': '/uk',
-        'ru-RU': '/ru',
-        'x-default': '/uk',
+        'uk-UA': '/uk/offline-meetings/public-speeches',
+        'ru-RU': '/ru/offline-meetings/public-speeches',
+        'x-default': '/uk/offline-meetings/public-speeches',
       },
     },
     openGraph: {

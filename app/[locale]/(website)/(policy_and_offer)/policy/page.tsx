@@ -9,6 +9,21 @@ import TitleNoStyles from '@/components/Common/TitleNoStyles/TitleNoStyles';
 import { web_site } from '@/helper/consts';
 import Section from '@/components/PolicyAndOffer/Section';
 
+export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
+  const { locale } = await params;
+
+  return {
+    alternates: {
+      canonical: `/${locale}/policy`,
+      languages: {
+        'uk-UA': '/uk/policy',
+        'ru-RU': '/ru/policy',
+        'x-default': '/uk/policy',
+      },
+    },
+  };
+}
+
 const PolicyPage = () => {
   const locale = useLocale();
   const policy = locale === 'uk' ? policyUK : policyRU;

@@ -15,11 +15,11 @@ export async function generateMetadata({ params }) {
     description: t('description'),
 
     alternates: {
-      canonical: `/${locale}`,
+      canonical: `/${locale}/calculator/parents-and-children-matrix`,
       languages: {
-        'uk-UA': '/uk',
-        'ru-RU': '/ru',
-        'x-default': '/uk',
+        'uk-UA': '/uk/calculator/parents-and-children-matrix',
+        'ru-RU': '/ru/calculator/parents-and-children-matrix',
+        'x-default': '/uk/calculator/parents-and-children-matrix',
       },
     },
     openGraph: {

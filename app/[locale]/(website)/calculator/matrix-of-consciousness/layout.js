@@ -15,11 +15,11 @@ export async function generateMetadata({ params }) {
     description: t('description'),
 
     alternates: {
-      canonical: `/${locale}`,
+      canonical: `/${locale}/calculator/matrix-of-consciousness`,
       languages: {
-        'uk-UA': '/uk',
-        'ru-RU': '/ru',
-        'x-default': '/uk',
+        'uk-UA': '/uk/calculator/matrix-of-consciousness',
+        'ru-RU': '/ru/calculator/matrix-of-consciousness',
+        'x-default': '/uk/calculator/matrix-of-consciousness',
       },
     },
     openGraph: {
