@@ -30,10 +30,6 @@ const Cover = ({ card, gift = false }: CoverProps) => {
     if (['http:', 'https:'].includes(parsedCover.protocol)) coverUrl = parsedCover.href;
   } catch {}
 
-  if (gift && locale === 'ru' && /сертификат/i.test(name?.ru || '')) {
-    coverUrl = '/assets/images/gift-certificate-ru.svg';
-  }
-
   useEffect(() => {
     setCoverFailed(false);
   }, [coverUrl]);
