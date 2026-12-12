@@ -180,7 +180,6 @@
 .arrow {
   display: none;
   position: absolute;
-  // bottom: 0;
 
   animation: arrow-move 3s infinite;
   transform-origin: top left;
@@ -197,6 +196,14 @@
 
   @media all and (min-width: $big_pc) {
     left: 767px;
+  }
+}
+
+
+.not_main {
+  @media all and (min-width: $min_desktop) {
+    left: 740px;
+    bottom: -30px;
   }
 }
 
