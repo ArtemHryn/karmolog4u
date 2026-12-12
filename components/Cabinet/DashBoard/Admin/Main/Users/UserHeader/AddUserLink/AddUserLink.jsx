@@ -1,11 +1,11 @@
-import Link from 'next/link';
+import Link from '@/i18n/navigation';
 
 import styles from '../UserHeader.module.scss';
 
 const AddUserLink = () => {
   return (
     <Link href={'/cabinet/dashboard/admin/users/add'} className={styles.link}>
-      <svg viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <svg aria-label="Add User Link" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
         <path
           fillRule="evenodd"
           clipRule="evenodd"

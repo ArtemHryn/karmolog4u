@@ -67,7 +67,7 @@ const UserCourseInfoAddCourse = ({ availableCourses, isLoadingCourses }) => {
                     })
                   }
                 >
-                  <svg viewBox="0 0 19 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <svg aria-label="User Course Info Add Course" viewBox="0 0 19 12" fill="none" xmlns="http://www.w3.org/2000/svg">
                     <path
                       fillRule="evenodd"
                       clipRule="evenodd"
@@ -81,7 +81,7 @@ const UserCourseInfoAddCourse = ({ availableCourses, isLoadingCourses }) => {
                   onClick={() => onAddingInstallment()}
                   title="частково"
                 >
-                  <svg viewBox="0 0 16 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <svg aria-label="User Course Info Add Course" viewBox="0 0 16 12" fill="none" xmlns="http://www.w3.org/2000/svg">
                     <path
                       fillRule="evenodd"
                       clipRule="evenodd"

@@ -2,7 +2,7 @@ import React from "react";
 
 function BlurLogo({ styled }) {
   return (
-    <svg
+    <svg aria-label="Blur Logo"
       width="590"
       height="590"
       viewBox="0 0 590 590"

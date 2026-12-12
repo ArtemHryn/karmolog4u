@@ -2,7 +2,7 @@ import styles from '../Filter.module.scss';
 
 const IsOpen = ({ isOpen }: { isOpen: boolean }) => {
   return (
-    <svg
+    <svg aria-label="Is Open"
       viewBox="0 0 24 24"
       fill="none"
       xmlns="http://www.w3.org/2000/svg"

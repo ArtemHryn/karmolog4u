@@ -6,6 +6,12 @@ const intlMiddleware = createMiddleware(localeConfig);
 
 export default async function middleware(req) {
   const { pathname } = req.nextUrl;
+  const localeFromPath = pathname.match(/^\/(uk|ru)(?:\/|$)/)?.[1];
+  const cookieLocale = req.cookies.get('NEXT_LOCALE')?.value;
+  const locale =
+    localeFromPath ??
+    (localeConfig.locales.includes(cookieLocale) ? cookieLocale : localeConfig.defaultLocale);
+  const redirectWithLocale = path => Response.redirect(new URL(`/${locale}${path}`, req.url));
   const isCabinetPath = /(?:^|\/)cabinet(?:\/|$)/.test(pathname);
   const token = isCabinetPath ? await getToken({ req, secret: process.env.AUTH_SECRET }) : null;
 
@@ -19,20 +25,20 @@ export default async function middleware(req) {
 
   // Обмеження доступу до /cabinet сторінок
   if (pathname.includes('/cabinet') && !isPublicPage && !token) {
-    return Response.redirect(new URL('/cabinet/login', req.url));
+    return redirectWithLocale('/cabinet/login');
   }
 
   // Редіректи для авторизованих користувачів
   if (pathname.includes('/cabinet/login') && token) {
-    return Response.redirect(new URL('/cabinet/dashboard', req.url));
+    return redirectWithLocale('/cabinet/dashboard');
   }
 
   if (token?.role === 'ADMIN' && pathname.includes('dashboard/user')) {
-    return Response.redirect(new URL('/cabinet/dashboard', req.url));
+    return redirectWithLocale('/cabinet/dashboard');
   }
 
   if (token?.role === 'USER' && pathname.includes('dashboard/admin')) {
-    return Response.redirect(new URL('/cabinet/dashboard', req.url));
+    return redirectWithLocale('/cabinet/dashboard');
   }
 
   // === У САМОМУ КІНЦІ: запускаємо next-intl (останній, обовʼязковий крок)

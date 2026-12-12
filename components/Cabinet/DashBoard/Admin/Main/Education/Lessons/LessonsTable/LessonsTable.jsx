@@ -1,7 +1,8 @@
 'use client';
 import { useEffect, useState } from 'react';
 import { useSession } from 'next-auth/react';
-import { useParams, useRouter } from 'next/navigation';
+import { useParams } from 'next/navigation';
+import { useRouter } from '@/i18n/navigation';
 import Filters from '../../TablesInfo/Filters/Filters';
 import Table from './Table/Table';
 import Actions from '../../Modules/ModulesTable/Actions/Actions';

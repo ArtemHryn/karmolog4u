@@ -1,7 +1,7 @@
 'use client';
 
-import Link from 'next/link';
-import { usePathname } from 'next/navigation';
+import Link from '@/i18n/navigation';
+import { usePathname } from '@/i18n/navigation';
 import { useSuspenseQuery } from '@tanstack/react-query';
 import { ToastContainer } from 'react-toastify';
 import AgreementInfo from './AgreementInfo/AgreementInfo';
@@ -82,7 +82,7 @@ const ConsultingHeader = ({ token, id }: ConsultingHeaderProps) => {
       {id === splitedPath.pop() && <AgreementInfo isSign={course?.purchaseInfo?.agreement} />}
       {showReturn && (
         <Link href={link} className={styles.link_back}>
-          <svg viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <svg aria-label="Consulting Header" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
             <path
               fillRule="evenodd"
               clipRule="evenodd"

@@ -17,7 +17,7 @@ const ProductElementInList = ({ card, gift = false }: ProductElementInListProps)
 
   return (
     <>
-      <Cover card={card} />
+      <Cover card={card} gift={gift} />
       <Info card={card} setShowModal={setShowModal} />
       {showModal && (
         <SimpleModalContainer setShowModal={setShowModal}>

@@ -2,7 +2,7 @@ import React from 'react'
 
 const Arrow = ({styled}) => {
   return (
-    <svg
+    <svg aria-label="Arrow"
       viewBox="0 0 20.0078 20.0078"
       fill="none"
       xmlns="http://www.w3.org/2000/svg"

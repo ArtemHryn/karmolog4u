@@ -17,7 +17,7 @@ const ActionsColumn = ({
           }}
           className={styles.button}
         >
-          <svg
+          <svg aria-label="Actions Column"
             viewBox="0 0 16 20"
             fill="none"
             xmlns="http://www.w3.org/2000/svg"
@@ -38,7 +38,7 @@ const ActionsColumn = ({
             setVisibleDialogToDelete(true);
           }}
         >
-          <svg
+          <svg aria-label="Actions Column"
             viewBox="0 0 20 20"
             fill="none"
             xmlns="http://www.w3.org/2000/svg"

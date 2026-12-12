@@ -1,6 +1,6 @@
 const NineTribesSvg = ({ styled }) => {
   return (
-    <svg className={styled} viewBox="0 0 618 617" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <svg aria-label="Nine Tribes Svg" className={styled} viewBox="0 0 618 617" fill="none" xmlns="http://www.w3.org/2000/svg">
       <rect
         x="0.708195"
         y="-0.00109124"

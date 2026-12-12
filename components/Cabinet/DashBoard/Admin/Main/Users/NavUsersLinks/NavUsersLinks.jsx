@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import Link from '@/i18n/navigation';
 
 import { unbounded } from '@/app/[locale]/layout';
 import styles from './NavUsersLinks.module.scss';

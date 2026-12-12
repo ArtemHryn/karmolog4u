@@ -1,7 +1,7 @@
 'use client';
 
 import { Swiper, SwiperSlide } from 'swiper/react';
-import Link from 'next/link';
+import Link from '@/i18n/navigation';
 import OpenDetailsLink from '@/components/Products/Gifts/OpenDetailsLink';
 import BagIcon from '@/components/Products/Gifts/BagIcon';
 

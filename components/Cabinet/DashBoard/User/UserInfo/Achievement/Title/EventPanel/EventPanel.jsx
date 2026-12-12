@@ -31,7 +31,7 @@ const EventPanel = () => {
   return (
     <div className={styles.wrapper}>
       <button className={styles.button} onClick={() => setShowModal(true)}>
-        <svg viewBox="0 0 18 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <svg aria-label="Event Panel" viewBox="0 0 18 20" fill="none" xmlns="http://www.w3.org/2000/svg">
           <path
             d="M13 0C13.55 0 14 0.45 14 1V2H15C16.654 2 18 3.346 18 5V17C18 18.654 16.654 20 15 20H3C1.346 20 0 18.654 0 17V5C0 3.346 1.346 2 3 2H4V1C4 0.45 4.45 0 5 0C5.55 0 6 0.45 6 1V2H12V1C12 0.45 12.45 0 13 0ZM2 11V17C2 17.551 2.449 18 3 18H15C15.551 18 16 17.551 16 17V11H2ZM5 13C5.55 13 6 13.45 6 14C6 14.55 5.55 15 5 15C4.45 15 4 14.55 4 14C4 13.45 4.45 13 5 13ZM13 13C13.55 13 14 13.45 14 14C14 14.55 13.55 15 13 15H9C8.45 15 8 14.55 8 14C8 13.45 8.45 13 9 13H13ZM3 4C2.449 4 2 4.449 2 5V9H16V5C16 4.449 15.551 4 15 4H14V5C14 5.55 13.55 6 13 6C12.45 6 12 5.55 12 5V4H6V5C6 5.55 5.55 6 5 6C4.45 6 4 5.55 4 5V4H3Z"
             fill="#AF9369"
@@ -39,7 +39,7 @@ const EventPanel = () => {
         </svg>
         {!!events && (
           <div className={styles.info}>
-            <svg viewBox="0 0 6 7" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <svg aria-label="Event Panel" viewBox="0 0 6 7" fill="none" xmlns="http://www.w3.org/2000/svg">
               <path
                 fillRule="evenodd"
                 clipRule="evenodd"

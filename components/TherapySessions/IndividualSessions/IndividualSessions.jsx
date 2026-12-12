@@ -30,7 +30,7 @@ function IndividualSessions() {
           />
           <Image
             src={'/assets/images/therapySessions/IndividualSessions.webp'}
-            alt="ub"
+            alt="Сергій Скляренко"
             width={519}
             height={468}
             className={styles.image}

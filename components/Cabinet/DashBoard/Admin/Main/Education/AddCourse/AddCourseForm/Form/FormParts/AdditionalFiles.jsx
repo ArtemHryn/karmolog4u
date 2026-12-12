@@ -83,7 +83,7 @@ const AdditionalFiles = ({ editFiles, title, form_name = fieldName }) => {
                 }}
               >
                 <p className={styles.file_name}>{file.originalName}</p>
-                <svg
+                <svg aria-label="Additional Files"
                   viewBox="0 0 16 16"
                   fill="none"
                   xmlns="http://www.w3.org/2000/svg"
@@ -109,7 +109,7 @@ const AdditionalFiles = ({ editFiles, title, form_name = fieldName }) => {
           })}
           max={MAX_FILES - files.length}
         />
-        <svg
+        <svg aria-label="Additional Files"
           viewBox="0 0 9 16"
           fill="none"
           xmlns="http://www.w3.org/2000/svg"

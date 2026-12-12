@@ -1,6 +1,6 @@
 'use client';
 
-import Link from 'next/link';
+import Link from '@/i18n/navigation';
 import { Swiper, SwiperSlide } from 'swiper/react';
 import { useLocale, useTranslations } from 'next-intl';
 import { Pagination } from 'swiper';

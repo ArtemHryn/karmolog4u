@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import Link from '@/i18n/navigation';
 import { useLocale, useTranslations } from 'next-intl';
 import { open_Sans, unbounded } from '@/app/[locale]//layout';
 import useLocalizedValue from '@/hooks/useLocalizedValue';
@@ -51,7 +51,7 @@ const Card = ({ card, link }) => {
             }`}
             dangerouslySetInnerHTML={{ __html: t.raw('next_slide') }}
           />
-          <svg
+          <svg aria-label="Card"
             xmlns="http://www.w3.org/2000/svg"
             viewBox="0 0 103 32"
             fill="none"

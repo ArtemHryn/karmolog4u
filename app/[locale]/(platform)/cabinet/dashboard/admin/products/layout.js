@@ -1,6 +1,6 @@
 'use client';
 
-import { usePathname } from 'next/navigation';
+import { usePathname } from '@/i18n/navigation';
 import Title from '@/components/Cabinet/DashBoard/Admin/Main/Products/Title/Title';
 
 import styles from './layout.module.scss';

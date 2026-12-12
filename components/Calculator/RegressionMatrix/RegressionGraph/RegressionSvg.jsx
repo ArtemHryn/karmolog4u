@@ -1,6 +1,6 @@
 const RegressionSvg = ({ styled }) => {
   return (
-    <svg viewBox="0 0 328 328" fill="none" xmlns="http://www.w3.org/2000/svg" className={styled}>
+    <svg aria-label="Regression Svg" viewBox="0 0 328 328" fill="none" xmlns="http://www.w3.org/2000/svg" className={styled}>
       <line x1="21" y1="163.5" x2="307" y2="163.5" stroke="#454545" />
       <rect x="63" y="63" width="202" height="202" stroke="#454545" strokeWidth="2" />
       <rect

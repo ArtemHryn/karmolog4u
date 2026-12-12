@@ -31,7 +31,7 @@ const AboutRetreat = () => {
   const t = useTranslations('Services.offline_meetings.retreat.about_retreat');
   return (
     <Container>
-      <Title styled={styles.title}>{t('title')}</Title>
+      <Title variant="h2" styled={styles.title}>{t('title')}</Title>
       <div className={styles.wrapper}>
         <div className={styles.text_container}>
           <p className={styles.text}>{t('about_topics')}</p>
@@ -50,8 +50,11 @@ const AboutRetreat = () => {
             src={'/assets/images/about_retreat.webp'}
             width={736}
             height={440}
-            alt="практики для отримання сили стародавніх предків, позбавлення від
-              страхів, отримання матеріального достатку"
+            alt={
+              locale === 'ru'
+                ? 'Практики для обретения силы древних предков, избавления от страхов и привлечения материального достатка'
+                : 'Практики для здобуття сили стародавніх предків, позбавлення від страхів і залучення матеріального достатку'
+            }
           />
         </picture>
       </div>

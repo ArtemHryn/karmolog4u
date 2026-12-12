@@ -17,7 +17,7 @@ const VideoNavigation = ({ currentVideo, setCurrentVideo, list }: VideoNavigatio
       onClick={() => setCurrentVideo(list[set])}
       className={styles.nav_button}
     >
-      <svg viewBox="0 0 7 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <svg aria-label="Video Navigation" viewBox="0 0 7 14" fill="none" xmlns="http://www.w3.org/2000/svg">
         <path
           fillRule="evenodd"
           clipRule="evenodd"

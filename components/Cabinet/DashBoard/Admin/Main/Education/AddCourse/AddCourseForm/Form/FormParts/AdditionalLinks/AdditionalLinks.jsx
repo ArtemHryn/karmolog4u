@@ -30,7 +30,7 @@ const AdditionalLinks = ({ title = '7. Додаткові посилання', f
               className={`${styles.input} ${styles.input_link}`}
             />
             <button className={styles.add_button} type="button" onClick={() => setShowModal(true)}>
-              <svg viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <svg aria-label="Additional Links" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <path
                   fillRule="evenodd"
                   clipRule="evenodd"

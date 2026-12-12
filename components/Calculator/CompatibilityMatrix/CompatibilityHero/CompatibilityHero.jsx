@@ -2,7 +2,8 @@
 import CalculatorHero from '@/components/Calculator/CalculatorHero/CalculatorHero';
 import CompatibilityMatrixForm from '../CompatibilityMatrixForm/CompatibilityMatrixForm';
 import { useEffect } from 'react';
-import { useSearchParams, useRouter, usePathname } from 'next/navigation';
+import { useSearchParams } from 'next/navigation';
+import { useRouter, usePathname } from '@/i18n/navigation';
 
 const heroData = {
   links: [

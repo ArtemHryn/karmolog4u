@@ -3,7 +3,7 @@ import Container from '@/components/Common/Container/Container';
 import Viber from '@/components/Common/SocialIcons/Viber';
 import Whatsapp from '@/components/Common/SocialIcons/Whatsapp';
 import Telegram from '@/components/Common/SocialIcons/Telegram';
-import Link from 'next/link';
+import Link from '@/i18n/navigation';
 import Logo from '@/components/Common/Icons/Logo';
 import BlurLogo from '@/components/Common/Icons/BlurLogo';
 import { unbounded } from '@/app/[locale]//layout';
@@ -43,7 +43,7 @@ function Feedback({ main }) {
             <br />
             {t('description2')}
           </p>
-          <svg
+          <svg aria-label="Feedback"
             xmlns="http://www.w3.org/2000/svg"
             width="125"
             height="52"

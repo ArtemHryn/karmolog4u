@@ -2,15 +2,12 @@ import { ReactNode } from 'react';
 
 import { web_site } from '@/helper/consts';
 
-export async function generateMetadata() {
+export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
+  await params;
+
   return {
     metadataBase: new URL(web_site),
-    title: 'Вхід в особистий кабінет',
-    description: 'Вхід в особистий кабінет',
-
     openGraph: {
-      title: 'Login',
-      description: 'Вхід в особистий кабінет',
       url: '/',
       siteName: 'Karmolog4u',
       images: [
@@ -43,9 +40,6 @@ export async function generateMetadata() {
       },
     },
     twitter: {
-      title: 'Login',
-      description: 'Вхід в особистий кабінет',
-
       images: ['/twitter-image.png'],
     },
     manifest: '/manifest.json',

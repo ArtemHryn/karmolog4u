@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import Link from '@/i18n/navigation';
 import styles from './OpenAccountProperties.module.scss';
 import { generateColorFromInitials } from '@/helper/users/generateColorFromInitials';
 

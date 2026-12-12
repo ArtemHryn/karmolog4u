@@ -1,6 +1,6 @@
 const ArrowDownV2 = ({ styled }) => {
   return (
-    <svg
+    <svg aria-label="Arrow Down V2"
       xmlns="http://www.w3.org/2000/svg"
       viewBox="0 0 38 38"
       width="38"

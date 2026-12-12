@@ -2,7 +2,7 @@ import styles from './SignOut.module.scss';
 
 const SignOutIcon = () => {
   return (
-    <svg viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg" className={styles.icon}>
+    <svg aria-label="Sign Out Icon" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg" className={styles.icon}>
       <g clipPath="url(#clip0_5394_10226)">
         <path
           d="M18.9692 8.52588L14.8442 4.40088L13.6667 5.58255L17.25 9.16588H5.51416V10.8325H17.25L13.6667 14.4159L14.845 15.5942L18.97 11.4692C19.1635 11.2758 19.317 11.0461 19.4217 10.7933C19.5265 10.5405 19.5804 10.2695 19.5804 9.99588C19.5804 9.72225 19.5265 9.45129 19.4217 9.1985C19.317 8.9457 19.1635 8.71601 18.97 8.52255L18.9692 8.52588Z"

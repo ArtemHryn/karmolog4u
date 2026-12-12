@@ -10,9 +10,9 @@ const PatentedMethods = () => {
   const t = useTranslations('Main.PatentedMethods');
   return (
     <Container styled={styles.container}>
-      <Title styled={styles.title}>
+      <Title variant="h2" styled={styles.title}>
         {t('title')}
-        <svg
+        <svg aria-label="Patended Methods"
           xmlns="http://www.w3.org/2000/svg"
           viewBox="0 0 150 39"
           fill="none"

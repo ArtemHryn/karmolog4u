@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import Link from '@/i18n/navigation';
 import { coursesTypeList } from '@/helper/platform/coursesList';
 import { ADVANCED } from '@/helper/consts';
 

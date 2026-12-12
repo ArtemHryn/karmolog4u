@@ -1,4 +1,4 @@
-import { useRouter } from 'next/navigation';
+import { useRouter } from '@/i18n/navigation';
 import { FormProvider, useForm } from 'react-hook-form';
 import { useSession } from 'next-auth/react';
 import { toast } from 'react-toastify';

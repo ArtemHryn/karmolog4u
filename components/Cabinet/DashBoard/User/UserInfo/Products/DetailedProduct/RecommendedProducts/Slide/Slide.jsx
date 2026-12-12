@@ -1,9 +1,8 @@
 import { useEffect, useState } from 'react';
 import Image from 'next/image';
-import Link from 'next/link';
+import Link from '@/i18n/navigation';
 import Logo from '@/components/Common/Icons/Logo';
 import { inter } from '@/app/[locale]/layout';
-import { web_site } from '../../../../../../../../../helper/consts';
 
 import styles from './Slide.module.scss';
 
@@ -32,7 +31,7 @@ const Slide = ({ slide }) => {
 
   return (
     <Link
-      href={`${web_site}/products/${productType[targetModule]}/${id}`}
+      href={`/products/${productType[targetModule]}/${id}`}
       target="_blank"
       rel="noreferrer noopener"
       className={`${styles.link}`}

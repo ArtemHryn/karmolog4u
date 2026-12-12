@@ -1,5 +1,5 @@
 import { useTranslations, useLocale } from 'next-intl';
-import Link from 'next/link';
+import Link from '@/i18n/navigation';
 import Container from '@/components/Common/Container/Container';
 import HeroNav from '@/components/Common/HeroNav/HeroNav';
 import CalculatorLogo from '@/components/Calculator/CalculatorLogo/CalculatorLogo';
@@ -38,7 +38,7 @@ function Calculator() {
             <ul className={styles.links_list}>
               {matrixLinks.map((links, index) => (
                 <li key={index}>
-                  <Link href={`/${locale}${links.href}`} className={styles.links}>
+                  <Link href={links.href} className={styles.links}>
                     {links.name[locale]}
                   </Link>
                 </li>

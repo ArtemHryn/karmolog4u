@@ -19,7 +19,7 @@ const CoverWithPrice = () => {
             className={styles.literature_btn}
             onClick={() => setShowModal(true)}
           >
-            <svg viewBox="0 0 24 25" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <svg aria-label="Cover With Price" viewBox="0 0 24 25" fill="none" xmlns="http://www.w3.org/2000/svg">
               <path
                 d="M11.878 5.8291L3 10.0136L11.878 12.8076L20.759 8.7786L11.878 5.8291Z"
                 stroke="#6C6C6C"

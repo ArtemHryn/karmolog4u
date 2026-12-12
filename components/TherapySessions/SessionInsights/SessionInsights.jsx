@@ -4,10 +4,11 @@ import React from 'react';
 import TitleNoStyles from '@/components/Common/TitleNoStyles/TitleNoStyles';
 
 import styles from './SessionInsights.module.scss';
-import { useTranslations } from 'next-intl';
+import { useLocale, useTranslations } from 'next-intl';
 
 function SessionInsights() {
   const t = useTranslations('Services.therapy_sessions.session_insights');
+  const locale = useLocale();
   return (
     <Container styled={styles.container} styledSection={styles.section}>
       <TitleNoStyles variant="h2" styled={`${styles.title}`}>
@@ -31,7 +32,7 @@ function SessionInsights() {
             src={'/assets/images/therapySessions/session-insight-mob.webp'}
             width={736}
             height={246}
-            alt="session-insight"
+            alt={locale === 'ru' ? 'Инсайты сессии' : 'Інсайти сесії'}
           />
         </picture>
       </div>

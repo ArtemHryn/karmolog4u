@@ -1,5 +1,5 @@
 import { useTranslations } from 'next-intl';
-import Link from 'next/link';
+import Link from '@/i18n/navigation';
 import { open_Sans, unbounded } from '@/app/[locale]/layout';
 
 import styles from './Modal.module.scss';
@@ -23,7 +23,7 @@ const ModalContext = () => {
   const t = useTranslations('Common.modal');
   return (
     <div className={styles.container}>
-      <h1 className={`${styles.title} ${unbounded.className}`}>{t('important_message')}</h1>
+      <h2 className={`${styles.title} ${unbounded.className}`}>{t('important_message')}</h2>
       <p className={styles.text}>
         {t('text')} <span>WhatsApp</span>, <span>Telegram</span> або <span>Viber</span>:
       </p>

@@ -1,6 +1,6 @@
 import { useEffect, useRef } from 'react';
 import { useParams } from 'next/navigation';
-import Link from 'next/link';
+import Link from '@/i18n/navigation';
 import { OverlayPanel } from 'primereact/overlaypanel';
 import { toast } from 'react-toastify';
 import OpenMenuIcon from '../../../../TablesInfo/Table/ActionsColumn/Icons/OpenMenuIcon';

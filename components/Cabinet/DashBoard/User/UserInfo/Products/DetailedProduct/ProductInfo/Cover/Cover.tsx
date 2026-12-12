@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import Link from '@/i18n/navigation';
 import YouTube from 'react-youtube';
 
 import Logo from '@/components/Common/Icons/Logo';

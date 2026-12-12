@@ -1,6 +1,6 @@
 const Achievement = ({ styled }) => {
   return (
-    <svg viewBox="0 0 18 18" xmlns="http://www.w3.org/2000/svg" className={styled}>
+    <svg aria-label="Achievement" viewBox="0 0 18 18" xmlns="http://www.w3.org/2000/svg" className={styled}>
       <path
         fillRule="evenodd"
         clipRule="evenodd"

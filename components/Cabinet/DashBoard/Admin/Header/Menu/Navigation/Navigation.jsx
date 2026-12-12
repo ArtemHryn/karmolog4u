@@ -1,7 +1,7 @@
 'use client';
 
-import { usePathname } from 'next/navigation';
-import Link from 'next/link';
+import { usePathname } from '@/i18n/navigation';
+import Link from '@/i18n/navigation';
 import Deleted from './Icons/Deleted';
 import Education from './Icons/Education';
 import Products from './Icons/Products';

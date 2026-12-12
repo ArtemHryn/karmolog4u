@@ -2,7 +2,7 @@ import styles from "./Arrow.module.scss";
 
 const ArrowTab = () => {
   return (
-    <svg
+    <svg aria-label="Arrow Tab"
       xmlns="http://www.w3.org/2000/svg"
       viewBox="0 0 180 159"
       fill="none"

@@ -2,7 +2,7 @@ import styles from '../EditButton.module.scss';
 
 const Edit = () => {
   return (
-    <svg
+    <svg aria-label="Edit"
       viewBox="0 0 20 20"
       fill="none"
       xmlns="http://www.w3.org/2000/svg"

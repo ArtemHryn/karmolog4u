@@ -1,6 +1,6 @@
 const MatrixSvg = ({ styled }) => {
   return (
-    <svg className={styled} viewBox="0 0 618 617" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <svg aria-label="Matrix Svg" className={styled} viewBox="0 0 618 617" fill="none" xmlns="http://www.w3.org/2000/svg">
       <line x1="311" y1="589" x2="311" y2="30" stroke="#454545" strokeWidth="2" />
       <line x1="591" y1="309" x2="32" y2="309" stroke="#454545" strokeWidth="2" />
       <line x1="113.293" y1="506.566" x2="508.566" y2="111.294" stroke="#454545" strokeWidth="2" />

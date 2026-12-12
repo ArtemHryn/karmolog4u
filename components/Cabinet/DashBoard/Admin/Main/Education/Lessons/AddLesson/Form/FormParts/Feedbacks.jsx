@@ -33,7 +33,7 @@ const Feedbacks = ({ title }) => {
                 onClick={() => remove(index)}
                 className={styles.remove_feedback}
               >
-                <svg viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <svg aria-label="Feedbacks" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
                   <path
                     fillRule="evenodd"
                     clipRule="evenodd"

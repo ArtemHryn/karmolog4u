@@ -1,5 +1,5 @@
 import { useEffect } from "react";
-import Link from "next/link";
+import Link from "@/i18n/navigation";
 import { useSwiper } from "swiper/react";
 import { useLocale } from "next-intl";
 
@@ -13,7 +13,7 @@ const NavLink = ({ link, index, currentRoute }) => {
   }, [currentRoute, index, link.href, swiper]);
   return (
     <Link
-      href={link.href}
+      href={`/products/${link.href}`}
       className={`${styles.link} ${currentRoute === link.href && styles.link_active}`}
     >
       {typeof link.name === 'string' ? link.name : link.name[locale]}

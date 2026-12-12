@@ -82,7 +82,10 @@ const ConsultingCourse = async ({ params }) => {
       />
       <WhatIsWaitingForYou cards={cards} column1Style={true} />
       <EduPricing
-        card={{ title: 'Консультантський курс', price: `${price}€` }}
+        card={{
+          title: locale === 'ru' ? 'Консультантский курс' : 'Консультантський курс',
+          price: `${price}€`,
+        }}
         additionalCard={additionalCards[locale]}
         addInfo={addInfo(price, practicePrice, practice)}
         additionalTitle={t('additionalTitle')}

@@ -16,11 +16,11 @@
 }
 
 .header {
-  @include fontRegular(24px, 400, 24px, $main_text_color, center);
+  @include fontRegular(24px, 400, 24px, $main_text_color);
   margin-bottom: 42px;
 
   @media all and (min-width: $min_tablet) {
-    @include fontRegular(36px, 400, 36px, $main_text_color, center);
+    @include fontRegular(36px, 400, 36px, $main_text_color);
   }
 
   @media all and (min-width: $min_desktop) {
@@ -40,11 +40,11 @@
 }
 
 .description {
-  @include fontRegular(16px, 400, 22.4px, $main_text_color, center);
+  @include fontRegular(16px, 400, 22.4px, $main_text_color);
   text-wrap: balance;
 
   @media screen and (min-width: $min_tablet) {
-    @include fontRegular(18px, 400, 25.2px, $main_text_color, center);
+    @include fontRegular(18px, 400, 25.2px, $main_text_color);
   }
 
   @media all and (min-width: $min_desktop) {

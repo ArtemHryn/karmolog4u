@@ -1,6 +1,7 @@
 import Image from 'next/image';
 import { useFormContext } from 'react-hook-form';
 import { useSession } from 'next-auth/react';
+import { useLocale } from 'next-intl';
 
 import { inter } from '@/app/[locale]/layout';
 import useCoverUpload from '@/hooks/useCoverUpload';
@@ -10,6 +11,7 @@ import AccountInfo from '../../../Header/AccountInfo/AccountInfo';
 const ProfilePhoto = () => {
   const { register, setValue, watch } = useFormContext();
   const { data: token } = useSession();
+  const locale = useLocale();
 
   const imageUrl = watch('cover');
   const mutation = useCoverUpload(setValue);
@@ -36,7 +38,7 @@ const ProfilePhoto = () => {
               src={imageUrl}
               width={80}
               height={80}
-              alt="профайл фото"
+              alt={locale === 'ru' ? 'Фото профиля' : 'Фото профілю'}
               className={styles.img}
             />
           ) : (
@@ -44,7 +46,7 @@ const ProfilePhoto = () => {
           )}
           <input
             type="file"
-            accept="image/png, image/webp, image/jpeg"
+            accept="image/png,image/webp,image/jpeg,image/avif,image/gif,image/heic,image/heif,image/jxl"
             hidden
             {...register('cover', { onChange: handleFileChange })}
           />

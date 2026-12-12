@@ -2,7 +2,7 @@ import React from 'react';
 
 const DemonMatrixSvg = ({styled}) => {
   return (
-    <svg
+    <svg aria-label="Demon Matrix Svg"
       viewBox="0 0 618 617"
       fill="none"
           xmlns="http://www.w3.org/2000/svg"

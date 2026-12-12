@@ -1,5 +1,6 @@
 'use client';
-import { useParams, usePathname } from 'next/navigation';
+import { useParams } from 'next/navigation';
+import { usePathname } from '@/i18n/navigation';
 import { useQuery } from '@tanstack/react-query';
 
 import Container from '@/components/Common/Container/Container';

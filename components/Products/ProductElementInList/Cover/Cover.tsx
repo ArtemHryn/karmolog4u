@@ -1,7 +1,8 @@
 import { useEffect, useState } from 'react';
-import { useParams, usePathname } from 'next/navigation';
+import { useParams } from 'next/navigation';
+import { usePathname } from '@/i18n/navigation';
 import { useLocale } from 'next-intl';
-import Link from 'next/link';
+import Link from '@/i18n/navigation';
 import Youtube from 'react-youtube';
 import Image from 'next/image';
 import Logo from '@/components/Common/Icons/Logo';
@@ -12,9 +13,10 @@ import styles from './Cover.module.scss';
 
 interface CoverProps {
   card: ProductCardProps;
+  gift?: boolean;
 }
 
-const Cover = ({ card }: CoverProps) => {
+const Cover = ({ card, gift = false }: CoverProps) => {
   const [coverFailed, setCoverFailed] = useState(false);
   const p = usePathname();
   const params = useParams();
@@ -27,6 +29,10 @@ const Cover = ({ card }: CoverProps) => {
     const parsedCover = new URL(normalizedCover);
     if (['http:', 'https:'].includes(parsedCover.protocol)) coverUrl = parsedCover.href;
   } catch {}
+
+  if (gift && locale === 'ru' && /сертификат/i.test(name?.ru || '')) {
+    coverUrl = '/assets/images/gift-certificate-ru.svg';
+  }
 
   useEffect(() => {
     setCoverFailed(false);
@@ -52,7 +58,7 @@ const Cover = ({ card }: CoverProps) => {
       {coverUrl && !coverFailed && (
         <Image
           src={coverUrl}
-          alt={name[locale] || 'Image'}
+          alt={name[locale] || (locale === 'ru' ? 'Изображение товара' : 'Зображення товару')}
           className={styles.video}
           width={302}
           height={190}

@@ -1,4 +1,4 @@
-import { usePathname, useRouter } from 'next/navigation';
+import { usePathname, useRouter } from '@/i18n/navigation';
 import Delete from './Icons/Delete';
 import Edit from './Icons/Edit';
 import Hide from './Icons/Hide';

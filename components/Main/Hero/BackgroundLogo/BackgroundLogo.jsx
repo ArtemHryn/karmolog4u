@@ -2,7 +2,7 @@ import styles from '../Hero.module.scss';
 
 const BackgroundLogo = () => {
   return (
-    <svg
+    <svg aria-label="Background Logo"
       className={styles.bg_logo}
       viewBox="0 0 819 906"
       fill="none"

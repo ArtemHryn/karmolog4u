@@ -1,11 +1,11 @@
-import Link from 'next/link';
+import Link from '@/i18n/navigation';
 
 import styles from './AddCourseLink.module.scss';
 
 const AddCourseLink = () => {
   return (
     <Link href={'/cabinet/dashboard/admin/education/add_course'} className={styles.link}>
-      <svg
+      <svg aria-label="Add Course Link"
         viewBox="0 0 16 16"
         fill="none"
         xmlns="http://www.w3.org/2000/svg"

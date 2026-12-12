@@ -16,7 +16,7 @@ const HeaderTemplate = ({ name, list, filter, setFilter }) => {
             op.current.toggle(e);
           }}
         >
-          <svg viewBox="0 0 14 8" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <svg aria-label="Header Template" viewBox="0 0 14 8" fill="none" xmlns="http://www.w3.org/2000/svg">
             <path
               fillRule="evenodd"
               clipRule="evenodd"
@@ -30,7 +30,7 @@ const HeaderTemplate = ({ name, list, filter, setFilter }) => {
         <div className={styles.overlay_wrapper}>
           <div className={styles.top_wrapper}>
             <p>{name}</p>
-            <svg
+            <svg aria-label="Header Template"
               viewBox="0 0 14 8"
               fill="none"
               xmlns="http://www.w3.org/2000/svg"

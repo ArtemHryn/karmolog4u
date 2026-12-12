@@ -1,4 +1,4 @@
-import { useRouter } from 'next/navigation';
+import { useRouter } from '@/i18n/navigation';
 import { Controller, useForm } from 'react-hook-form';
 import TextMaskInput from 'react-text-mask';
 import { open_Sans } from '@/app/[locale]//layout';
@@ -96,7 +96,7 @@ const DemonMatrixForm = ({ setDate, setName, setIsShowMatrix, name, date, redire
                     id={`code_${index}`}
                   />
                   <label htmlFor={`code_${index}`}>
-                    <svg viewBox="0,0,50,50">
+                    <svg aria-label="Demon Matrix Form" viewBox="0,0,50,50">
                       <path d="M5 30 L 20 45 L 45 5"></path>
                     </svg>
                   </label>

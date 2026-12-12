@@ -1,6 +1,6 @@
 const TikTok = ({ styled }) => {
   return (
-    <svg
+    <svg aria-label="Tik Tok"
       xmlns="http://www.w3.org/2000/svg"
       viewBox="0 0 48 48"
       fill="none"

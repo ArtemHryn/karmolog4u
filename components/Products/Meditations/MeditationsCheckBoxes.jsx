@@ -25,7 +25,7 @@ const MeditationsCheckBoxes = ({
             }}
           />
           <label htmlFor="check-23">
-            <svg viewBox="0,0,50,50">
+            <svg aria-label="Meditations Check Boxes" viewBox="0,0,50,50">
               <path d="M5 30 L 20 45 L 45 5"></path>
             </svg>
           </label>
@@ -44,7 +44,7 @@ const MeditationsCheckBoxes = ({
             }}
           />
           <label htmlFor="check-24">
-            <svg viewBox="0,0,50,50">
+            <svg aria-label="Meditations Check Boxes" viewBox="0,0,50,50">
               <path d="M5 30 L 20 45 L 45 5"></path>
             </svg>
           </label>
@@ -63,7 +63,7 @@ const MeditationsCheckBoxes = ({
             }}
           />
           <label htmlFor="check-25">
-            <svg viewBox="0,0,50,50">
+            <svg aria-label="Meditations Check Boxes" viewBox="0,0,50,50">
               <path d="M5 30 L 20 45 L 45 5"></path>
             </svg>
           </label>

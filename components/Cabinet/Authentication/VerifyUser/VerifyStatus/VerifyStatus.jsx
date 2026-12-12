@@ -1,6 +1,6 @@
 import { unbounded } from '@/app/[locale]/layout';
 import styles from './VerifyStatus.module.scss';
-import Link from 'next/link';
+import Link from '@/i18n/navigation';
 
 const VerifyStatus = ({ message }) => {
   return (

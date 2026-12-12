@@ -9,7 +9,7 @@ const HolisticPowerTables = ({ table }) => {
   if (Object.keys(table).length === 0) return null;
   return (
     <div className={styles.main_wrapper}>
-      <TitleNoStyles styled={styles.title}>{t('table_tile')}</TitleNoStyles>
+      <TitleNoStyles variant="h3" styled={styles.title}>{t('table_tile')}</TitleNoStyles>
       <ul className={styles.main_table}>
         {table.map(el => (
           <li key={el.name[locale]} className={styles.main_table_element}>

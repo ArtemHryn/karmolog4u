@@ -5,7 +5,7 @@ const AddPromo = ({ setShowModal }) => {
   return (
     <>
       <button className={styles.button} onClick={() => setShowModal(true)}>
-        <svg
+        <svg aria-label="Add Promo"
           viewBox="0 0 16 16"
           fill="none"
           xmlns="http://www.w3.org/2000/svg"

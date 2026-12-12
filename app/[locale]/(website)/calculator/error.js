@@ -1,10 +1,12 @@
 'use client';
-import { usePathname } from 'next/navigation';
-import { redirect } from 'next/navigation';
+import { usePathname } from '@/i18n/navigation';
+import { redirect } from '@/i18n/navigation';
+import { useLocale } from 'next-intl';
 
 const ErrorHandler = () => {
   const pathname = usePathname();
-  redirect(pathname);
+  const locale = useLocale();
+  redirect({ href: pathname, locale });
 };
 
 export default ErrorHandler;

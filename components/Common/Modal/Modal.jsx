@@ -1,6 +1,6 @@
 "use client";
 import { useCallback, useRef, useEffect } from "react";
-import { useRouter } from "next/navigation";
+import { useRouter } from '@/i18n/navigation';
 
 import styles from "./Modal.module.scss";
 

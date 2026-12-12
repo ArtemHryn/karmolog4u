@@ -186,16 +186,17 @@
   transform-origin: top left;
 
   @media all and (min-width: $min_desktop) {
-    left: 699px;
+    left: 759px;
+    bottom: 40px;
     display: block;
   }
 
   @media all and (min-width: $mac) {
-    left: 713px;
+    left: 753px;
   }
 
   @media all and (min-width: $big_pc) {
-    left: 697px;
+    left: 767px;
   }
 }
 

@@ -2,12 +2,13 @@ import React from 'react';
 import styles from './Footer.module.scss';
 import stylesSocial from './SocialLinks.module.scss';
 import SocialLinks from '@/components/Main/SocialLinks/SocialLinks';
-import Link from 'next/link';
+import Link from '@/i18n/navigation';
 import Logo from '@/components/Common/Icons/Logo';
-import { useTranslations } from 'next-intl';
+import { useLocale, useTranslations } from 'next-intl';
 
 function Footer() {
   const t = useTranslations('Footer');
+  const locale = useLocale();
   return (
     <footer className={styles.wrap}>
       <div className={styles.footer}>
@@ -31,7 +32,10 @@ function Footer() {
             <a href="mailto:karmolog4u@gmail.com" className={`${styles.hover}`}>
               karmolog4u@gmail.com
             </a>
-            <p>© 2023. All Rights Reserved</p>
+            <p>
+              © {new Date().getFullYear()}.{' '}
+              {locale === 'ru' ? 'Все права защищены' : 'Усі права захищено'}
+            </p>
           </div>
         </div>
       </div>

@@ -1,7 +1,9 @@
 'use client';
 
-import { useParams, usePathname } from 'next/navigation';
-import Link from 'next/link';
+import { useParams } from 'next/navigation';
+import { useLocale } from 'next-intl';
+import { usePathname } from '@/i18n/navigation';
+import Link from '@/i18n/navigation';
 import { useQuery } from '@tanstack/react-query';
 
 import AccountLabel from './AccountLabel/AccountLabel';
@@ -14,6 +16,7 @@ import { unbounded } from '../../../../../../app/[locale]/fonts';
 
 const CourseHeader = ({ token }) => {
   const pathName = usePathname();
+  const locale = useLocale();
   const { course_id } = useParams();
 
   const {
@@ -28,7 +31,13 @@ const CourseHeader = ({ token }) => {
   const sections = {
     ssk: { style: styles.ssk, title: 'САМ СОБІ КАРМОЛОГ' },
     advanced: { style: styles.advanced, title: 'Поглиблений курс' },
-    consulting: { style: styles.consulting, title: '<span>КОНСУЛЬТАНТСЬКИЙ</span> КУРС ' },
+    consulting: {
+      style: styles.consulting,
+      title:
+        locale === 'ru'
+          ? '<span>КОНСУЛЬТАНТСКИЙ</span> КУРС'
+          : '<span>КОНСУЛЬТАНТСЬКИЙ</span> КУРС',
+    },
   };
 
   const activeSection = Object.keys(sections).find(key => pathName.includes(key));

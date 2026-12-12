@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import Link from '@/i18n/navigation';
 import Logo from '../Header/Logo';
 import Navigation from '../Header/Menu/Navigation/Navigation';
 import SignOut from '../Header/Menu/SignOut/SignOut';

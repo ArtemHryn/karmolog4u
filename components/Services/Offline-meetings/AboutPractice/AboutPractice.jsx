@@ -11,7 +11,7 @@ const AboutPractice = ({ practiceSteps, showResult, title }) => {
   const renderPracticeSteps = Array.isArray(practiceSteps) ? practiceSteps : practiceSteps[locale];
   return (
     <Container>
-      <Title styled={styles.title}>{title[locale]}</Title>
+      <Title variant="h2" styled={styles.title}>{title[locale]}</Title>
       <ul className={`${styles.list} ${styles.list_first}`}>
         {renderPracticeSteps.map((step, index) => (
           <li key={index} className={styles.list_item}>

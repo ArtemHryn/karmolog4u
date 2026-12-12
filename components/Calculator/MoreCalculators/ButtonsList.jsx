@@ -1,6 +1,6 @@
 'use client';
-import Link from 'next/link';
-import { usePathname } from 'next/navigation';
+import Link from '@/i18n/navigation';
+import { usePathname } from '@/i18n/navigation';
 import { useLocale } from 'next-intl';
 
 import { matrixLinks } from '@/helper/calculator/buttonsList';
@@ -14,7 +14,7 @@ const ButtonsList = ({ date, name }) => {
   return (
     <ul className={styles.links_list}>
       {matrixLinks.map((links, index) =>
-        `/${locale}${links.href}` === pathname ? null : (
+        links.href === pathname ? null : (
           <li key={index}>
             <Link
               href={

@@ -15,7 +15,7 @@ const ModalContent = ({ course, setOpenMoreDetails }) => {
           className={`${styles.open_button} ${open_Sans.className}`}
         >
           Повернутись{' '}
-          <svg viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <svg aria-label="Modal Content" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
             <path
               fillRule="evenodd"
               clipRule="evenodd"

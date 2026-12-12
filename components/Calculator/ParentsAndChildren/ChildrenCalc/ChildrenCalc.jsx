@@ -15,7 +15,7 @@ const ChildrenCalc = () => {
     <div className={styles.main_wrapper}>
       <Logo styled={`${styles.logo} ${styles.logo1}`} />
       <Logo styled={`${styles.logo} ${styles.logo2}`} />
-      <TitleNoStyles styled={styles.title}>
+      <TitleNoStyles variant="h2" styled={styles.title}>
         <span>{t('calc_online')}</span> {t('calc_keys')}
       </TitleNoStyles>
       <ChildrenForm setShowTable={setShowTable} setTable={setTable} />

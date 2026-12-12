@@ -1,6 +1,6 @@
 const ToSSKIcon = () => {
   return (
-    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+    <svg aria-label="To SSK" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
       <g id="Property 1=Details">
         <path
           id="Icon"

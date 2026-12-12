@@ -1,7 +1,8 @@
 'use client';
 
-import Link from 'next/link';
-import { useParams, usePathname } from 'next/navigation';
+import Link from '@/i18n/navigation';
+import { useParams } from 'next/navigation';
+import { usePathname } from '@/i18n/navigation';
 import { useSession } from 'next-auth/react';
 import { CourseInfoHeaderWithChatProps } from '@/types/ssk_course';
 import LiteratureList from './Icons/LiteratureList';

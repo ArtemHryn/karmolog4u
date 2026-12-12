@@ -2,6 +2,7 @@
 import TitleNoStyles from '@/components/Common/TitleNoStyles/TitleNoStyles';
 import { open_Sans } from '@/app/[locale]//layout';
 import Logo from './Logo';
+import Link from '@/i18n/navigation';
 
 import styles from './NotFound.module.scss';
 
@@ -17,12 +18,12 @@ const NotFoundComponent = () => {
         сайту та знайти ключ до глибокого розуміння себе. Разом ми розкриємо двері до внутрішнього
         світу та гармонії.
       </p>
-      <button
-        onClick={() => (window.location.href = '/')}
+      <Link
+        href="/"
         className={`${styles.link} ${open_Sans.className}`}
       >
         На головну
-      </button>
+      </Link>
     </div>
   );
 };

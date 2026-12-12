@@ -9,7 +9,7 @@ const KarmologistPageTariffs = ({ tariffs, warning, link }) => {
   const t = useTranslations('Education.karmologist_himself.karmologist_page_tariff');
   return (
     <Container>
-      <Title styled={styles.title}>{t('title')}</Title>
+      <Title variant="h2" styled={styles.title}>{t('title')}</Title>
       {warning && <p className={styles.warning}>{warning}</p>}
       <Slider tariffs={tariffs} link={link} />
     </Container>

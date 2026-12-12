@@ -1,6 +1,6 @@
 const ChartTree = ({ styled }) => {
   return (
-    <svg
+    <svg aria-label="Chart Tree"
       xmlns="http://www.w3.org/2000/svg"
       viewBox="0 0 30 30"
       className={styled}

@@ -17,7 +17,7 @@ const PaymentTick = ({ formName, name }: paymentTickProps) => {
         {...register(`${formName}`)}
       />
       <label htmlFor={`${formName}`}>
-        <svg viewBox="0,0,50,50">
+        <svg aria-label="Payment Tick" viewBox="0,0,50,50">
           <path d="M5 30 L 20 45 L 45 5"></path>
         </svg>
       </label>

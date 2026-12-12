@@ -1,6 +1,6 @@
 const ShoppingBag = ({ styled }) => {
   return (
-    <svg
+    <svg aria-label="Shopping Bag"
       xmlns="http://www.w3.org/2000/svg"
       width="24"
       height="24"

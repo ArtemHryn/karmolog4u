@@ -49,7 +49,7 @@ const ModalAddLinks = ({ setShowModal, fieldName, title, linkFieldName = 'name' 
                       type="button"
                       onClick={() => append({ [linkFieldName]: '', link: '' })}
                     >
-                      <svg viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <svg aria-label="Modal Add Links" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
                         <path
                           fillRule="evenodd"
                           clipRule="evenodd"
@@ -65,7 +65,7 @@ const ModalAddLinks = ({ setShowModal, fieldName, title, linkFieldName = 'name' 
                   onClick={() => remove(index)}
                   className={styles.remove_button}
                 >
-                  <svg
+                  <svg aria-label="Modal Add Links"
                     width="24"
                     height="25"
                     viewBox="0 0 24 25"
@@ -90,7 +90,7 @@ const ModalAddLinks = ({ setShowModal, fieldName, title, linkFieldName = 'name' 
           className={`${styles.save_button} ${open_Sans.className}`}
           onClick={() => setShowModal(false)}
         >
-          <svg viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <svg aria-label="Modal Add Links" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
             <path
               fillRule="evenodd"
               clipRule="evenodd"

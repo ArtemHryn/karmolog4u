@@ -3,7 +3,7 @@ import { unbounded } from '@/app/[locale]//layout';
 import Container from '@/components/Common/Container/Container';
 import Whatsapp from '@/components/Common/SocialIcons/Whatsapp';
 import Telegram from '@/components/Common/SocialIcons/Telegram';
-import Link from 'next/link';
+import Link from '@/i18n/navigation';
 import styles from './SocialInfoDesc.module.scss';
 import Logo from '@/components/Common/Icons/Logo';
 import BlurLogo from '@/components/Common/Icons/BlurLogo';
@@ -43,7 +43,7 @@ function SocialInfoDesc({ socialList }) {
               {t('reach_your_goal')}
             </p>
           </div>
-          <svg
+          <svg aria-label="Social Info Desc"
             xmlns="http://www.w3.org/2000/svg"
             width="125"
             height="52"

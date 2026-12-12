@@ -1,7 +1,7 @@
-import { redirect } from 'next/navigation';
+﻿import { localizedRedirect as redirect } from '@/i18n/serverNavigation';
 
 const UserPage = async () => {
-  redirect('/cabinet/dashboard/user/achievement');
+  await redirect('/cabinet/dashboard/user/achievement');
 };
 
 export default UserPage;

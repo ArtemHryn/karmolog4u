@@ -1,4 +1,5 @@
 import Image from 'next/image';
+import { useLocale } from 'next-intl';
 import { useFormContext } from 'react-hook-form';
 import { useSession } from 'next-auth/react';
 import { toast } from 'react-toastify';
@@ -7,6 +8,7 @@ import useCoverUpload from '@/hooks/useCoverUpload';
 import styles from './Cover.module.scss';
 
 const Cover = () => {
+  const locale = useLocale();
   const { register, setValue, watch } = useFormContext();
   const { data: token } = useSession();
 
@@ -31,11 +33,11 @@ const Cover = () => {
       <label className={styles.img_label}>
         {isUrl ? (
           <div className={`${styles.image_wrapper}`}>
-            <Image width={140} height={140} alt="cover" src={imageUrl} className={styles.image} />
+            <Image width={140} height={140} alt={locale === 'ru' ? 'Обложка события' : 'Обкладинка події'} src={imageUrl} className={styles.image} />
           </div>
         ) : (
           <div className={`${styles.image_wrapper} ${styles.no_image}`}>
-            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <svg aria-label="Cover" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
               <path d="M13 11V6H11V11H6V13H11V18H13V13H18V11H13Z" fill="#2961E0" />
             </svg>
             <p className={styles.add_image_text}>

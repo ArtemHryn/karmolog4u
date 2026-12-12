@@ -6,7 +6,7 @@ import styles from './UserActions.module.scss';
 import { useSession } from 'next-auth/react';
 import { banOrDeleteAccount } from '@/helper/platform/banOrDeleteUser';
 import { toast } from 'react-toastify';
-import { useRouter } from 'next/navigation';
+import { useRouter } from '@/i18n/navigation';
 import { base_url } from '@/helper/consts';
 
 type UserActionsProps = {

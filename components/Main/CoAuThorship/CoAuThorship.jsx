@@ -12,7 +12,7 @@ const CoAuThorship = () => {
     <Container styled={styles.container} styledSection={styles.section}>
       <div className={styles.spot} />
       <div>
-        <h1 className={`${styles.header} ${unbounded.className}`}>{t('title')}</h1>
+        <h2 className={`${styles.header} ${unbounded.className}`}>{t('title')}</h2>
         <div className={styles.description_wrapper}>
           <p className={styles.description}>{t('description1')}</p>
           <p className={styles.description}>{t('description2')}</p>

@@ -2,7 +2,7 @@ import React from "react";
 
 function Eye() {
   return (
-    <svg
+    <svg aria-label="Eye"
       xmlns="http://www.w3.org/2000/svg"
       width="30"
       height="24"

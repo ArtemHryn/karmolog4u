@@ -1,6 +1,6 @@
 const GraduationCap = ({ styled }) => {
   return (
-    <svg
+    <svg aria-label="Graduation Cap"
       xmlns="http://www.w3.org/2000/svg"
       viewBox="0 0 86 87"
       fill="none"

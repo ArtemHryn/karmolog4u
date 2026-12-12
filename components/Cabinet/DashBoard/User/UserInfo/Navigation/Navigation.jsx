@@ -1,6 +1,6 @@
 'use client';
-import { usePathname } from 'next/navigation';
-import Link from 'next/link';
+import { usePathname } from '@/i18n/navigation';
+import Link from '@/i18n/navigation';
 import Products from './Icons/Products';
 import Achievement from './Icons/Achievement';
 import Education from './Icons/Education';

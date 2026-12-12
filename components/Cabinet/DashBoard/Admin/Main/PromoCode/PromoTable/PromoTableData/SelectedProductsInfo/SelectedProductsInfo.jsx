@@ -66,7 +66,7 @@ const SelectedProductsInfo = ({ selectedProducts }) => {
         <p>{selectedProducts.length} пункти обрано:</p>
         <button className={styles.button} onClick={() => setVisibleDialogToDelete(true)}>
           Видалити
-          <svg
+          <svg aria-label="Selected Products Info"
             width="20"
             height="20"
             viewBox="0 0 20 20"

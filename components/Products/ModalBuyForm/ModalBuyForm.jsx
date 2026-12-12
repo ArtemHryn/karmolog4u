@@ -37,7 +37,7 @@ const ModalBuyForm = ({ card }) => {
         ) : (
           <Image
             src={imageSrc}
-            alt="замовлення"
+            alt={name[locale]}
             width={91}
             height={72}
             unoptimized

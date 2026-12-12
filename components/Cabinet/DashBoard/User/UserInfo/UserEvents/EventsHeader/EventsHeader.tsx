@@ -1,5 +1,5 @@
 import Logo from '@/components/Cabinet/Authentication/FormHeader/Logo';
-import Link from 'next/link';
+import Link from '@/i18n/navigation';
 import AccountLabel from '../../../CoursesDetails/CourseHeader/AccountLabel/AccountLabel';
 
 import styles from './EventsHeader.module.scss';

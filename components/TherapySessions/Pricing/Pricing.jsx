@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import Link from '@/i18n/navigation';
 import { useLocale, useTranslations } from 'next-intl';
 import Container from '@/components/Common/Container/Container';
 import Card from './Card';

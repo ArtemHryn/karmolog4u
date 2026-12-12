@@ -10,7 +10,7 @@ const ModalHeader = ({ setShowModal }) => {
         className={styles.close_button}
         type="button"
       >
-        <svg
+        <svg aria-label="Modal Header"
           viewBox="0 0 12 13"
           fill="none"
           xmlns="http://www.w3.org/2000/svg"

@@ -1,5 +1,5 @@
 import { useEffect } from 'react';
-import { useRouter } from 'next/navigation';
+import { useRouter } from '@/i18n/navigation';
 import { Controller, useForm } from 'react-hook-form';
 import TextMaskInput from 'react-text-mask';
 import { Dropdown } from 'primereact/dropdown';

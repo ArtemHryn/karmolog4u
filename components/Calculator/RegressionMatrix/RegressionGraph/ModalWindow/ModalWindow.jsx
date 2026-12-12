@@ -28,7 +28,7 @@ const ModalWindow = ({ matrix, setShowModal, currentKey, translation }) => {
     <div className={styles.layout} onClick={onBackdropClick}>
       <div className={styles.modal}>
         <button onClick={() => setShowModal(false)}>
-          <svg
+          <svg aria-label="Modal Window"
             className={styles.close}
             viewBox="0 0 20 20"
             fill="none"

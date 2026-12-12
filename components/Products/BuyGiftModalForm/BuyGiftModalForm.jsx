@@ -27,7 +27,7 @@ const BuyGiftModalForm = ({ gift }) => {
 
   return (
     <div className={styles.modal_container}>
-      <Title styled={styles.title}>{t('title')}:</Title>
+      <Title variant="h2" styled={styles.title}>{t('title')}:</Title>
       <div className={styles.order_wrapper}>
         {showFallback ? (
           <div className={styles.img_error}>
@@ -36,7 +36,7 @@ const BuyGiftModalForm = ({ gift }) => {
         ) : (
           <Image
             src={imageSrc}
-            alt="замовлення"
+            alt={name[locale]}
             width={91}
             height={72}
             unoptimized

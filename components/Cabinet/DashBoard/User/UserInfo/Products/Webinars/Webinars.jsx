@@ -1,6 +1,6 @@
 'use client';
 
-import { usePathname } from 'next/navigation';
+import { usePathname } from '@/i18n/navigation';
 import { useSession } from 'next-auth/react';
 import ErrorLoading from '../../../ErrorLoading/ErrorLoading';
 import Loader from '../../../Loader/Loader';

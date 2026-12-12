@@ -1,7 +1,7 @@
-import { redirect } from 'next/navigation';
+﻿import { localizedRedirect as redirect } from '@/i18n/serverNavigation';
 
-const page = () => {
-  return redirect('/cabinet/dashboard/user/education');
+const page = async () => {
+  return await redirect('/cabinet/dashboard/user/education');
 };
 
 export default page;

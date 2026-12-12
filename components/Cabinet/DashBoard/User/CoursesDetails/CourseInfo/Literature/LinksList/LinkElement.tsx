@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import Link from '@/i18n/navigation';
 import { BonusLinkItem } from '@/types/cons_adv_courses';
 
 import styles from './LinksList.module.scss';

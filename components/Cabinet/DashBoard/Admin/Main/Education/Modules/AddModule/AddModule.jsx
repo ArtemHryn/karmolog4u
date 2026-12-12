@@ -1,5 +1,5 @@
 'use client';
-import { usePathname } from 'next/navigation';
+import { usePathname } from '@/i18n/navigation';
 
 import { ToastContainer } from 'react-toastify';
 import NavEducationLinks from '../NavEducationLinks/NavEducationLinks';

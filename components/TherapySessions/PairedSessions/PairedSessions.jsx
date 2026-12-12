@@ -10,7 +10,7 @@ function PairedSessions() {
   const locale = useLocale();
   return (
     <Container>
-      <Title styled={`${styles.title}`}>{t('title')}</Title>
+      <Title variant="h2" styled={`${styles.title}`}>{t('title')}</Title>
       <div className={styles.wrap}>
         <article className={`${styles.article} ${locale === 'ru' ? styles.article_ru : ''}`}>
           <p>{t('text1')}</p>
@@ -24,7 +24,7 @@ function PairedSessions() {
           />
           <Image
             src={'/assets/images/therapySessions/PairedSessions.webp'}
-            alt="ub"
+            alt={locale === 'ru' ? 'Парные сеансы' : 'Парні сесії'}
             width={628}
             height={377}
             className={styles.image}

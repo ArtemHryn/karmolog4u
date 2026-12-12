@@ -1,9 +1,9 @@
 'use client';
 
-import Link from 'next/link';
+import Link from '@/i18n/navigation';
 import { useMutation } from '@tanstack/react-query';
 import { toast } from 'react-toastify';
-import { useRouter } from 'next/navigation';
+import { useRouter } from '@/i18n/navigation';
 import { useForm } from 'react-hook-form';
 import FormHeader from '../FormHeader/FormHeader';
 import { base_url } from '@/helper/consts';

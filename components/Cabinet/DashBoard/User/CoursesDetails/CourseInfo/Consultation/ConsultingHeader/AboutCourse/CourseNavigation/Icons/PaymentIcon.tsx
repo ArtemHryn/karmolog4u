@@ -1,7 +1,7 @@
 const PaymentIcon = () => {
   return (
     <>
-      <svg viewBox="0 0 34 24" xmlns="http://www.w3.org/2000/svg">
+      <svg aria-label="Payment Icon" viewBox="0 0 34 24" xmlns="http://www.w3.org/2000/svg">
         <path
           fillRule="evenodd"
           clipRule="evenodd"

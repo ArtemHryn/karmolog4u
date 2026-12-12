@@ -17,7 +17,7 @@ const SixteenWorkingCornersGraph = ({ matrix }) => {
   if (!matrix) return null;
   return (
     <div>
-      <TitleNoStyles styled={styles.title}>{t('working_corners_graph')}</TitleNoStyles>
+      <TitleNoStyles variant="h3" styled={styles.title}>{t('working_corners_graph')}</TitleNoStyles>
       <div className={styles.graph_wrapper}>
         <SixteenWorkingCornersSvg styled={styles.graph} />
         <Top matrix={matrix} hideInnerAdditionalKeys hideAdditionalKeys showThirdKey />

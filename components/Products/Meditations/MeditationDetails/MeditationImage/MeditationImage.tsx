@@ -4,7 +4,8 @@ import Logo from '@/components/Common/Icons/Logo';
 
 import styles from './MeditationImage.module.scss';
 import { useState } from 'react';
-import Link from 'next/link';
+import Link from '@/i18n/navigation';
+import { useLocale } from 'next-intl';
 
 interface MeditationImageProps {
   video: { video: string; playlist?: string };
@@ -13,6 +14,7 @@ interface MeditationImageProps {
 
 const MeditationImage = ({ video, cover }: MeditationImageProps) => {
   const [error, setError] = useState(false);
+  const locale = useLocale();
   if ((!video && !cover && !cover?.startsWith('http')) || error) {
     return (
       <div className={styles.no_image}>
@@ -28,7 +30,7 @@ const MeditationImage = ({ video, cover }: MeditationImageProps) => {
       ) : (
         <Image
           src={cover}
-          alt="Meditation cover"
+          alt={locale === 'ru' ? 'Обложка медитации' : 'Обкладинка медитації'}
           width={736}
           height={462}
           className={styles.video}

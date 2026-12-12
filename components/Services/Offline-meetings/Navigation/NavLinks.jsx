@@ -1,6 +1,6 @@
 'use client';
-import { usePathname } from 'next/navigation';
-import Link from 'next/link';
+import { usePathname } from '@/i18n/navigation';
+import Link from '@/i18n/navigation';
 
 import styles from './Navigation.module.scss';
 import { unbounded } from '@/app/[locale]//layout';
@@ -21,7 +21,7 @@ const NavLinks = () => {
       {navLinks.map(({ name, link }) => (
         <li key={link}>
           <Link
-            href={link}
+            href={`/offline-meetings/${link}`}
             className={`${styles.nav_link} ${unbounded.className} ${
               link === currentRoute ? styles.nav_link_active : ''
             }`}

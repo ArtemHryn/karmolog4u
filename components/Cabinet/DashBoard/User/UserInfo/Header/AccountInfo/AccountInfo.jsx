@@ -3,8 +3,10 @@
 import { useSession } from 'next-auth/react';
 import styles from './AccountInfo.module.scss';
 import Image from 'next/image';
+import { useLocale } from 'next-intl';
 const AccountInfo = ({ showOnMobile }) => {
   const { data } = useSession();
+  const locale = useLocale();
   const showCover = !!data?.user.cover;
   return (
     <div className={`${showOnMobile ? styles.show : styles.wrapper}`}>
@@ -13,11 +15,11 @@ const AccountInfo = ({ showOnMobile }) => {
           src={data?.user.cover || ''}
           width={150}
           height={150}
-          alt={data?.user.name || 'Фото профіля'}
+          alt={data?.user.name || (locale === 'ru' ? 'Фото профиля' : 'Фото профілю')}
           className={styles.img}
         />
       ) : (
-        <svg
+        <svg aria-label="Account Info"
           viewBox="0 0 18 24"
           fill="none"
           xmlns="http://www.w3.org/2000/svg"

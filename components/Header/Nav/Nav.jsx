@@ -1,6 +1,6 @@
 'use client';
 import React, { useState } from 'react';
-import Link from 'next/link';
+import Link from '@/i18n/navigation';
 import styles from './Nav.module.scss';
 import ArrowDown from '@/components/Common/Icons/ArrowDown';
 import { useLocale } from 'next-intl';
@@ -29,7 +29,7 @@ const links = [
         link: '/karmologist-himself',
       },
       {
-        name: { uk: 'Консультантський курс', ru: 'Консультантський курс' },
+        name: { uk: 'Консультантський курс', ru: 'Консультантский курс' },
         link: '/consulting-course',
       },
       { name: { uk: 'Поглиблений курс', ru: 'Углубленный курс' }, link: '/advanced-course' },
@@ -105,7 +105,7 @@ function Nav({ setIsOpen }) {
                 {item.links.map((link, index) => (
                   <li key={index} className={styles.dropdown_item}>
                     <Link
-                      href={`/${locale}${link.link}`}
+                      href={link.link}
                       className={styles.dropdown_link}
                       onClick={() => setIsOpen && setIsOpen(false)}
                     >

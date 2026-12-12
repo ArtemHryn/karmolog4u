@@ -1,6 +1,7 @@
 'use client';
 
-import { useParams, useSelectedLayoutSegment, usePathname } from 'next/navigation';
+import { useParams, useSelectedLayoutSegment } from 'next/navigation';
+import { usePathname } from '@/i18n/navigation';
 import Container from '@/components/Common/Container/Container';
 import InternalNavTitle from '@/components/Common/InternalNavTitle/InternalNavTitle';
 import ProductsNavLinks from './ProductsNavLinks/ProductsNavLinks';

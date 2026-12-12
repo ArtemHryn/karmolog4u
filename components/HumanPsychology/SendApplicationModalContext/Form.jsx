@@ -2,10 +2,10 @@
 
 import { useState } from 'react';
 import { Controller, useForm } from 'react-hook-form';
-import Link from 'next/link';
+import Link from '@/i18n/navigation';
 import PhoneInput from 'react-phone-input-2';
 import TextMaskInput from 'react-text-mask';
-import { useRouter } from 'next/navigation';
+import { useRouter } from '@/i18n/navigation';
 
 import Field from './Field';
 
@@ -266,7 +266,7 @@ const Form = ({ setIsSent }) => {
           onChange={e => setLicense(e.target.checked)}
         />
         <label htmlFor="license">
-          <svg viewBox="0,0,50,50">
+          <svg aria-label="Form" viewBox="0,0,50,50">
             <path d="M5 30 L 20 45 L 45 5"></path>
           </svg>
         </label>

@@ -2,7 +2,7 @@ import React from "react";
 
 const SliderArrow = ({ styled }) => {
   return (
-    <svg
+    <svg aria-label="Slider Arrow"
       xmlns="http://www.w3.org/2000/svg"
       viewBox="0 0 13 24"
       fill="none"

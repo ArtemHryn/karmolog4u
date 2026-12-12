@@ -2,7 +2,7 @@ import React from "react";
 
 const ToggleArrow = ({ styled }) => {
   return (
-    <svg
+    <svg aria-label="Toggle Arrow"
       xmlns="http://www.w3.org/2000/svg"
       className={styled}
       viewBox="0 0 50 50"

@@ -35,7 +35,7 @@ function AboutFoundation() {
         </div>
       </Container>
       <Container>
-        <Title styled={styles.title}>{t('additional_title')}</Title>
+        <Title variant="h2" styled={styles.title}>{t('additional_title')}</Title>
         <div className={styles.section}>
           <picture className={styles.img}>
             <source

@@ -1,6 +1,6 @@
 import React from 'react';
 import { useForm, useFieldArray, Controller } from 'react-hook-form';
-import { useRouter } from 'next/navigation';
+import { useRouter } from '@/i18n/navigation';
 import TextMaskInput from 'react-text-mask';
 
 import { open_Sans } from '@/app/[locale]//layout';
@@ -81,7 +81,7 @@ const GroupMatrixForm = ({ usersInfo, setUsersInfo, setIsShowMatrix }) => {
                       onClick={() => remove(index)}
                       type="button"
                     >
-                      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 12" fill="none">
+                      <svg aria-label="Group Matrix Form" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 12" fill="none">
                         <path d="M7 5V0H5V5H0V7H5V12H7V7H12V5H7Z" fill="#FDFDFD" />
                       </svg>
                     </button>
@@ -100,7 +100,7 @@ const GroupMatrixForm = ({ usersInfo, setUsersInfo, setIsShowMatrix }) => {
             onClick={() => append()}
             type="button"
           >
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 12" fill="none">
+            <svg aria-label="Group Matrix Form" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 12" fill="none">
               <path d="M7 5V0H5V5H0V7H5V12H7V7H12V5H7Z" fill="#FDFDFD" />
             </svg>
             {t('add_more')}

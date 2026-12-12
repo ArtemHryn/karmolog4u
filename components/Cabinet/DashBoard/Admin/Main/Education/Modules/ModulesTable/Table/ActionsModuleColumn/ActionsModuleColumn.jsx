@@ -2,7 +2,7 @@ import { useEffect, useRef } from 'react';
 import OpenMenuIcon from '../../../../TablesInfo/Table/ActionsColumn/Icons/OpenMenuIcon';
 import { OverlayPanel } from 'primereact/overlaypanel';
 
-import Link from 'next/link';
+import Link from '@/i18n/navigation';
 import Edit from '../../../../TablesInfo/Table/ActionsColumn/Icons/Edit';
 import DeleteCourseIcon from '../../../../TablesInfo/Table/ActionsColumn/Icons/DeleteCourseIcon';
 import styles from './ActionsModuleColumn.module.scss';
@@ -42,7 +42,7 @@ const ActionsModuleColumn = ({
                 href={`/cabinet/dashboard/admin/education/${courseId}/modules/${rowData.id}/lessons`}
                 className={styles.list_action_tag}
               >
-                <svg viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <svg aria-label="Actions Module Column" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
                   <path
                     fillRule="evenodd"
                     clipRule="evenodd"

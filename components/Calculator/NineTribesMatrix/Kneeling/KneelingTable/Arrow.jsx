@@ -2,7 +2,7 @@ import styles from './KneelingTable.module.scss';
 
 const Arrow = () => {
   return (
-    <svg
+    <svg aria-label="Arrow"
       className={styles.arrow}
       viewBox="0 0 14 13"
       fill="none"

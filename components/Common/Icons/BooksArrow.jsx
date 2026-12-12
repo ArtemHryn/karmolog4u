@@ -1,6 +1,6 @@
 const BooksArrow = ({styled}) => {
   return (
-    <svg
+    <svg aria-label="Books Arrow"
       xmlns="http://www.w3.org/2000/svg"
       viewBox="0 0 138 81"
       className={styled}

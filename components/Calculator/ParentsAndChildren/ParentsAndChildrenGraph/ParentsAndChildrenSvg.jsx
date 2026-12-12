@@ -1,6 +1,6 @@
 const ParentsAndChildrenSvg = ({ styled }) => {
   return (
-    <svg viewBox="0 0 619 617" fill="none" xmlns="http://www.w3.org/2000/svg" className={styled}>
+    <svg aria-label="Parents And Children Svg" viewBox="0 0 619 617" fill="none" xmlns="http://www.w3.org/2000/svg" className={styled}>
       <rect
         x="0.708195"
         y="-0.00109124"

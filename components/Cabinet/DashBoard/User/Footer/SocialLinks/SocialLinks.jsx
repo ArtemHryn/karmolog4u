@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import Link from '@/i18n/navigation';
 import Instagram from '@/components/Common/SocialIcons/Instagram';
 import Telegram from '@/components/Common/SocialIcons/Telegram';
 import TikTok from '@/components/Common/SocialIcons/TikTok';

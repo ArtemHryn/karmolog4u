@@ -6,7 +6,7 @@ import Burger from './Burger';
 import Menu from './Menu/Menu';
 
 import styles from './Header.module.scss';
-import Link from 'next/link';
+import Link from '@/i18n/navigation';
 
 const Header = () => {
   const [showMenu, setShowMenu] = useState(false);

@@ -1,7 +1,10 @@
 'use client';
 import { Swiper, SwiperSlide } from 'swiper/react';
 import { Pagination } from 'swiper';
+import { useLocale } from 'next-intl';
+import { useState } from 'react';
 import BookSlide from './BookSlide';
+import SliderArrow from '@/components/Common/Icons/SliderArrow';
 
 import styles from './Books.module.scss';
 import ProductsLoading from '../../../Products/ProductsLoading/ProductsLoading';
@@ -38,7 +41,16 @@ export const booksTemplate = [
 ];
 
 const Books = () => {
+  const locale = useLocale();
+  const [swiper, setSwiper] = useState(null);
+  const [navigationState, setNavigationState] = useState({ isBeginning: true, isEnd: false });
+
+  const updateNavigationState = instance => {
+    setNavigationState({ isBeginning: instance.isBeginning, isEnd: instance.isEnd });
+  };
+
   const pagination = {
+    el: `.${styles.pagination_container}`,
     clickable: true,
     renderBullet: function (index, className) {
       return `<span class="${className} ${styles.pagination}"></span>`;
@@ -67,12 +79,14 @@ const Books = () => {
     <div className={styles.books_wrapper}>
       <Swiper
         modules={[Pagination]}
+        onSwiper={instance => {
+          setSwiper(instance);
+          updateNavigationState(instance);
+        }}
+        onSlideChange={updateNavigationState}
+        onBreakpoint={updateNavigationState}
         spaceBetween={24}
         pagination={pagination}
-        style={{
-          '--swiper-pagination-bullet-inactive-color': '#454545;',
-          '--swiper-pagination-color': '#CFB691',
-        }}
         className={styles.swiper}
         breakpoints={{
           360: {
@@ -93,6 +107,27 @@ const Books = () => {
           </SwiperSlide>
         ))}
       </Swiper>
+      <div className={styles.controls}>
+        <button
+          type="button"
+          className={styles.navigation_button}
+          aria-label={locale === 'ru' ? 'Предыдущие книги' : 'Попередні книги'}
+          disabled={!swiper || navigationState.isBeginning}
+          onClick={() => swiper?.slidePrev()}
+        >
+          <SliderArrow styled={styles.navigation_arrow_prev} />
+        </button>
+        <div className={styles.pagination_container} />
+        <button
+          type="button"
+          className={styles.navigation_button}
+          aria-label={locale === 'ru' ? 'Следующие книги' : 'Наступні книги'}
+          disabled={!swiper || navigationState.isEnd}
+          onClick={() => swiper?.slideNext()}
+        >
+          <SliderArrow styled={styles.navigation_arrow} />
+        </button>
+      </div>
     </div>
   );
 };

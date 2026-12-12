@@ -1,10 +1,10 @@
-import Link from 'next/link';
+import Link from '@/i18n/navigation';
 import { SSKLessonListItem } from '@/types/ssk_course';
 import TitleNoStyles from '@/components/Common/TitleNoStyles/TitleNoStyles';
 import { open_Sans } from '@/app/[locale]/layout';
 
 import styles from './LessonsList.module.scss';
-import { usePathname } from 'next/navigation';
+import { usePathname } from '@/i18n/navigation';
 
 interface LessonProps {
   lesson: SSKLessonListItem;

@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
-import { useParams, usePathname } from 'next/navigation';
+import { useParams } from 'next/navigation';
+import { usePathname } from '@/i18n/navigation';
 import { useSession } from 'next-auth/react';
 import { DataTable } from 'primereact/datatable';
 import { Column } from 'primereact/column';
@@ -18,7 +19,7 @@ import { accessTypeList } from '@/helper/platform/coursesList';
 
 import styles from './Table.module.scss';
 import './table.scss';
-import Link from 'next/link';
+import Link from '@/i18n/navigation';
 
 const Table = ({
   selectedProducts,

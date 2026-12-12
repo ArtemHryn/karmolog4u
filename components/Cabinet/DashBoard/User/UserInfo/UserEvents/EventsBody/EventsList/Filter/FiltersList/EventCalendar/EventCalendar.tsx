@@ -32,7 +32,7 @@ const EventCalendar = ({ dates, setDates }: EventCalendarProps) => {
         className={styles.show_calendar_button}
         onClick={() => calendarRef.current?.show()}
       >
-        <svg viewBox="0 0 18 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <svg aria-label="Event Calendar" viewBox="0 0 18 20" fill="none" xmlns="http://www.w3.org/2000/svg">
           <path
             fillRule="evenodd"
             clipRule="evenodd"

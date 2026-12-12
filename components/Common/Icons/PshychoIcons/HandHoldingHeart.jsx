@@ -1,6 +1,6 @@
 const HandHoldingHeart = ({ styled }) => {
   return (
-    <svg
+    <svg aria-label="Hand Holding Heart"
       xmlns="http://www.w3.org/2000/svg"
       viewBox="0 0 86 87"
       fill="none"

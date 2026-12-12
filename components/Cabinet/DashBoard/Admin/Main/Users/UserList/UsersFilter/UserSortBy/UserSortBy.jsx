@@ -30,7 +30,7 @@ const UserSortBy = ({ selectedFilter, setSelectedFilter }) => {
           op.current.toggle(e);
         }}
       >
-        <svg viewBox="0 0 20 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <svg aria-label="User Sort By" viewBox="0 0 20 16" fill="none" xmlns="http://www.w3.org/2000/svg">
           <path
             fillRule="evenodd"
             clipRule="evenodd"

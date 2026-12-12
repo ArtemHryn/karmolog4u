@@ -1,6 +1,6 @@
 const Arrow = () => {
   return (
-    <svg viewBox="0 0 14 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <svg aria-label="Arrow" viewBox="0 0 14 15" fill="none" xmlns="http://www.w3.org/2000/svg">
       <path
         fillRule="evenodd"
         clipRule="evenodd"

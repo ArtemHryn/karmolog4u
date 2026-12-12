@@ -1,6 +1,6 @@
 const AlarmClock = ({ styled }) => {
   return (
-    <svg
+    <svg aria-label="Alarm Clock"
       xmlns="http://www.w3.org/2000/svg"
       viewBox="0 0 24 24"
       className={styled}

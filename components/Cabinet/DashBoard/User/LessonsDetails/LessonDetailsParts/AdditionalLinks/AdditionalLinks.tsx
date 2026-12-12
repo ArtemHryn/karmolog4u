@@ -1,5 +1,5 @@
 import TitleNoStyles from '@/components/Common/TitleNoStyles/TitleNoStyles';
-import Link from 'next/link';
+import Link from '@/i18n/navigation';
 import styles from './AdditionalLinks.module.scss';
 
 interface AdditionalLinksProps {

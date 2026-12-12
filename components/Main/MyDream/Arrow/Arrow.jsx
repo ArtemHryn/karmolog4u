@@ -2,7 +2,7 @@ import styles from "./Arrow.module.scss";
 
 const Arrow = () => {
   return (
-    <svg
+    <svg aria-label="Arrow"
       xmlns="http://www.w3.org/2000/svg"
       width={38}
       height={75}

@@ -2,7 +2,7 @@ import Image from 'next/image';
 
 import styles from './CoursesList.module.scss';
 import { unbounded } from '@/app/[locale]/layout';
-import Link from 'next/link';
+import Link from '@/i18n/navigation';
 import {
   ADVANCED,
   CONSULTING,

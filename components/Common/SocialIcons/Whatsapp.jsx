@@ -1,7 +1,7 @@
 
 const Whatsapp = ({ styled }) => {
   return (
-    <svg
+    <svg aria-label="Whatsapp"
       xmlns="http://www.w3.org/2000/svg"
       viewBox="0 0 18 18"
       fill="none"

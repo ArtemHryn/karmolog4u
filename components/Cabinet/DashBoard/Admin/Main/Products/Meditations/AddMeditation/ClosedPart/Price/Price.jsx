@@ -63,7 +63,7 @@ const Price = () => {
             onClick={() => setShowDiscount(true)}
             className={`${styles.discount_button} ${open_Sans.className}`}
           >
-            <svg viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <svg aria-label="Price" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
               <path d="M7 5V0H5V5H0V7H5V12H7V7H12V5H7Z" fill="#2961E0" />
             </svg>
             Додати знижку

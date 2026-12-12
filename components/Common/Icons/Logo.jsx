@@ -1,6 +1,6 @@
 const Logo = ({ styled }) => {
   return (
-    <svg
+    <svg aria-label="Logo"
       viewBox="0 0 70 70"
       fill="currentColor"
       className={`${styled ? styled : ""}`}

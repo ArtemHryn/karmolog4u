@@ -1,5 +1,5 @@
-import Link from 'next/link';
-import { usePathname } from 'next/navigation';
+import Link from '@/i18n/navigation';
+import { usePathname } from '@/i18n/navigation';
 
 import styles from './Actions.module.scss';
 
@@ -13,7 +13,7 @@ const AddButton = () => {
 
   return (
     <Link href={`${pathName}/add`} className={styles.link_to_add_module}>
-      <svg viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <svg aria-label="Add Button" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
         <path
           fillRule="evenodd"
           clipRule="evenodd"

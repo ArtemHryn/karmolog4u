@@ -10,7 +10,7 @@ const NineTribesTables = ({ tables }) => {
   if (tablesList.length === 0) return null;
   return (
     <div>
-      <TitleNoStyles styled={styles.title}>{t('nine_tribes_table_title')}</TitleNoStyles>
+      <TitleNoStyles variant="h2" styled={styles.title}>{t('nine_tribes_table_title')}</TitleNoStyles>
       <ul className={styles.tables_list}>
         {tablesList.map((table, index) => (
           <NineTribesOneTable table={tables[table]} key={index} />

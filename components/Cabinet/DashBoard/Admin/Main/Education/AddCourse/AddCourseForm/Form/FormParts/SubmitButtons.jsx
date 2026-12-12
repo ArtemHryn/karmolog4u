@@ -13,7 +13,7 @@ const SubmitButtons = ({ setStatusAndSubmit }) => {
           onClick={() => setStatusAndSubmit(PUBLISHED)}
           className={`${styles.submit_button} ${styles.submit_button_published} ${open_Sans.className}`}
         >
-          <svg viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <svg aria-label="Submit Buttons" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
             <path
               fillRule="evenodd"
               clipRule="evenodd"
@@ -28,7 +28,7 @@ const SubmitButtons = ({ setStatusAndSubmit }) => {
           onClick={() => setStatusAndSubmit(DRAFT)}
           className={`${styles.submit_button} ${styles.submit_button_draft} ${open_Sans.className}`}
         >
-          <svg viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <svg aria-label="Submit Buttons" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
             <path
               fillRule="evenodd"
               clipRule="evenodd"

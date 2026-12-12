@@ -3,7 +3,7 @@ import TariffList from './TariffList/TariffList';
 import Title from '@/components/Common/Title/Title';
 
 import styles from './ConsultationsTariff.module.scss';
-import Link from 'next/link';
+import Link from '@/i18n/navigation';
 import { useTranslations } from 'next-intl';
 
 const ConsultationsTariff = () => {
@@ -11,7 +11,7 @@ const ConsultationsTariff = () => {
 
   return (
     <Container>
-      <Title styled={`${styles.title}`}>{t('title')}</Title>
+      <Title variant="h2" styled={`${styles.title}`}>{t('title')}</Title>
       <p className={styles.warning}>
         {t('warning')}{' '}
         <Link href={'/offer'} target="_blank">

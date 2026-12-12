@@ -2,7 +2,7 @@ import React from 'react';
 
 const TalismanMatrixSvg = ({ styled }) => {
   return (
-    <svg viewBox="0 0 618 617" fill="none" xmlns="http://www.w3.org/2000/svg" className={styled}>
+    <svg aria-label="Talisman Matrix Svg" viewBox="0 0 618 617" fill="none" xmlns="http://www.w3.org/2000/svg" className={styled}>
       <line x1="311" y1="589" x2="311" y2="30" stroke="#454545" strokeWidth="2" />
       <line x1="591" y1="309" x2="32" y2="309" stroke="#454545" strokeWidth="2" />
       <rect x="112.5" y="110.5" width="397" height="397" stroke="#454545" strokeWidth="3" />

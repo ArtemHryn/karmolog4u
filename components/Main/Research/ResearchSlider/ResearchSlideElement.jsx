@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import Link from '@/i18n/navigation';
 import Logo from '@/components/Common/Icons/Logo';
 import { open_Sans } from '@/app/[locale]//layout';
 

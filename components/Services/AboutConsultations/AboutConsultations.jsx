@@ -9,7 +9,7 @@ const AboutConsultations = () => {
   const t = useTranslations('Services.consultations.about_consultation');
   return (
     <Container>
-      <Title styled={`${styles.title}`}>{t('title')}</Title>
+      <Title variant="h2" styled={`${styles.title}`}>{t('title')}</Title>
       <div className={styles.wrapper}>
         <article className={styles.article}>
           <p>{t('text1')}</p>

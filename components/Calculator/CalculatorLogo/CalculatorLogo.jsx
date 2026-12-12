@@ -3,7 +3,7 @@ import style from "./Calculator.module.scss";
 function CalculatorLogo({ styled }) {
   return (
     <div className={`${style.wrap} ${styled ? styled : ""}`}>
-      <svg
+      <svg aria-label="Calculator Logo"
         xmlns="http://www.w3.org/2000/svg"
         width="201"
         height="201"

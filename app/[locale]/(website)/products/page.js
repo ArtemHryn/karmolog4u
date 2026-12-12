@@ -1,7 +1,7 @@
-import { redirect } from "next/navigation";
+﻿import { localizedRedirect as redirect } from '@/i18n/serverNavigation';
 
-const Products = () => {
-  redirect("/products/meditations");
+const Products = async () => {
+  await redirect("/products/meditations");
 };
 
 export default Products;

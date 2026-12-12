@@ -1,7 +1,7 @@
 const AgreementIcon = () => {
   return (
     <>
-      <svg viewBox="0 0 27 34" xmlns="http://www.w3.org/2000/svg">
+      <svg aria-label="Agreement" viewBox="0 0 27 34" xmlns="http://www.w3.org/2000/svg">
         <path
           fillRule="evenodd"
           clipRule="evenodd"

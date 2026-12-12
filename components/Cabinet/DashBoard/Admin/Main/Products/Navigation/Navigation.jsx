@@ -1,11 +1,11 @@
 'use client';
 
 import { useEffect, useState } from 'react';
-import { usePathname } from 'next/navigation';
+import { usePathname } from '@/i18n/navigation';
 import { useQuery } from '@tanstack/react-query';
 import { toast, ToastContainer } from 'react-toastify';
 import { useSession } from 'next-auth/react';
-import Link from 'next/link';
+import Link from '@/i18n/navigation';
 
 import { base_url } from '@/helper/consts';
 import styles from './Navigation.module.scss';
@@ -68,7 +68,7 @@ const Navigation = () => {
         {navList.map(({ name, count, link }) => (
           <li key={link} className={`${styles.item}`}>
             <Link
-              href={link}
+              href={`/cabinet/dashboard/admin/products/${link}`}
               className={`${styles.link} ${pathname.includes(link) ? styles.link_active : ''}`}
             >
               {name}

@@ -29,7 +29,7 @@ const ActionsColumn = ({ rowData }) => {
         disabled={mutation.isPending}
       >
         {banned ? (
-          <svg
+          <svg aria-label="Actions Column"
             xmlns="http://www.w3.org/2000/svg"
             viewBox="0 0 96.108 122.88"
             className={styles.icon}
@@ -42,7 +42,7 @@ const ActionsColumn = ({ rowData }) => {
             />
           </svg>
         ) : (
-          <svg
+          <svg aria-label="Actions Column"
             xmlns="http://www.w3.org/2000/svg"
             viewBox="0 0 122.88 109.652"
             className={styles.icon}
@@ -62,7 +62,7 @@ const ActionsColumn = ({ rowData }) => {
         disabled={mutation.isPending}
       >
         {toDelete ? (
-          <svg
+          <svg aria-label="Actions Column"
             viewBox="0 0 20 17"
             fill="none"
             xmlns="http://www.w3.org/2000/svg"
@@ -76,7 +76,7 @@ const ActionsColumn = ({ rowData }) => {
             />
           </svg>
         ) : (
-          <svg
+          <svg aria-label="Actions Column"
             viewBox="0 0 20 20"
             fill="none"
             xmlns="http://www.w3.org/2000/svg"

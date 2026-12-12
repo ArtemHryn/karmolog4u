@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import Link from '@/i18n/navigation';
 import HeroNavArrow from '../Icons/HeroNavArrow';
 
 import styles from './HeroNav.module.scss';

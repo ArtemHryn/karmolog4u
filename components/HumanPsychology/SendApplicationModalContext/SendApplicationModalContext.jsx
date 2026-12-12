@@ -11,12 +11,12 @@ const SendApplicationModalContext = () => {
 
   return isSent ? (
     <div className={styles.successful_container}>
-      <Title styled={styles.successful_title}>{t('thanks')} </Title>
+      <Title variant="h2" styled={styles.successful_title}>{t('thanks')} </Title>
       <p className={styles.successful_text}>{t('we_will_contact')}</p>
     </div>
   ) : (
     <div className={styles.modal_container}>
-      <Title styled={styles.title}>{t('app_has_sent')}</Title>
+      <Title variant="h2" styled={styles.title}>{t('app_has_sent')}</Title>
       <Form setIsSent={setIsSent} />
     </div>
   );

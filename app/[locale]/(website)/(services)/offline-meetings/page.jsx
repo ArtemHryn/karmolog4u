@@ -1,7 +1,7 @@
-import { redirect } from "next/navigation";
+﻿import { localizedRedirect as redirect } from '@/i18n/serverNavigation';
 
-const OfflineMeetings = () => {
-  redirect("offline-meetings/nailing");
+const OfflineMeetings = async () => {
+  await redirect("offline-meetings/nailing");
 };
 
 export default OfflineMeetings;

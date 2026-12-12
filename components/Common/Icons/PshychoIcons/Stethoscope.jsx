@@ -1,6 +1,6 @@
 const Stethoscope = ({ styled }) => {
   return (
-    <svg
+    <svg aria-label="Stethoscope"
       xmlns="http://www.w3.org/2000/svg"
       viewBox="0 0 40 40"
       fill="none"

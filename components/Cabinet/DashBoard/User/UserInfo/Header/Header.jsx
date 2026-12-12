@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import Link from '@/i18n/navigation';
 import Logo from '../../../../../Common/Icons/Logo';
 import styles from './Header.module.scss';
 import Greeting from './Greeting/Greeting';

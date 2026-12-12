@@ -1,6 +1,6 @@
 import { open_Sans } from '@/app/[locale]/layout';
 import styles from './FormParts.module.scss';
-import { usePathname, useRouter } from 'next/navigation';
+import { usePathname, useRouter } from '@/i18n/navigation';
 
 const ActionButtons = ({ isEditModule }) => {
   const pathName = usePathname();
@@ -9,7 +9,7 @@ const ActionButtons = ({ isEditModule }) => {
   return (
     <div className={styles.buttons_wrapper}>
       <button className={`${styles.button} ${styles.button_submit} ${open_Sans.className}`}>
-        <svg viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <svg aria-label="Action Buttons" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
           <path
             fillRule="evenodd"
             clipRule="evenodd"
@@ -24,7 +24,7 @@ const ActionButtons = ({ isEditModule }) => {
         className={`${styles.button} ${styles.button_back} ${open_Sans.className}`}
         onClick={() => router.push(`${pathName.split('/').slice(0, -1).join('/')}`)}
       >
-        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <svg aria-label="Action Buttons" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
           <path
             fillRule="evenodd"
             clipRule="evenodd"

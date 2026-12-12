@@ -4,7 +4,7 @@ import { EventRow } from '@/types/events';
 import OpenMenuIcon from './Icons/OpenMenuIcon';
 
 import styles from './ActionsColumn.module.scss';
-import Link from 'next/link';
+import Link from '@/i18n/navigation';
 import Edit from './Icons/Edit';
 import Delete from './Icons/Delete';
 import useDeleteEvents from '@/hooks/useDeleteEvents';

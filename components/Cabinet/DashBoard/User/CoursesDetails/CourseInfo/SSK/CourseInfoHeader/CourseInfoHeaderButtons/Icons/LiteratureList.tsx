@@ -1,6 +1,6 @@
 const LiteratureList = () => {
   return (
-    <svg
+    <svg aria-label="Literature List"
       width="30"
       height="20"
       viewBox="0 0 30 20"

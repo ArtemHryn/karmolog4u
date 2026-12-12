@@ -2,7 +2,7 @@ import React from 'react';
 
 const PrevLesson = () => {
   return (
-    <svg viewBox="0 0 14 14" xmlns="http://www.w3.org/2000/svg">
+    <svg aria-label="Prev Lesson" viewBox="0 0 14 14" xmlns="http://www.w3.org/2000/svg">
       <path
         fillRule="evenodd"
         clipRule="evenodd"

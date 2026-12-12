@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="480" viewBox="0 0 480 480">
+  <rect x="129" y="207" width="222" height="89" fill="#f7f7f5" />
+  <g fill="#242424" font-family="Arial, sans-serif" font-size="13" font-weight="700">
+    <text x="140" y="228">ТЕХНОЛОГИИ ТРЕНИНГА:</text>
+    <text x="140" y="247">любимый «сложный»</text>
+    <text x="140" y="266">участник</text>
+  </g>
+  <rect x="129" y="296" width="222" height="29" fill="#f7f7f5" />
+  <text x="140" y="315" fill="#d7aa68" font-family="Arial, sans-serif" font-size="7.5" font-style="italic">
+    под редакцией Леонида Николаева
+  </text>
+</svg>

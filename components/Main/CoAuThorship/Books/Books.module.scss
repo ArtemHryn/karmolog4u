@@ -11,7 +11,7 @@
 //Swiper
 
 .swiper {
-  margin-bottom: 30px;
+  margin-bottom: 0;
 
   &> :global(.swiper-wrapper) {
     margin-bottom: 30px;
@@ -20,13 +20,66 @@
 
 .pagination {
   opacity: 1 !important;
+}
 
-  @media all and (min-width: $min_tablet) {
-    .swiper>.swiper-pagination {
-      display: none !important;
-      bottom: 100px;
-    }
+.controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  margin: 0 0 30px;
+}
+
+.pagination_container {
+  position: static !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: auto !important;
+
+  :global(.swiper-pagination-bullet) {
+    background-color: #454545;
+    opacity: 1;
   }
+
+  :global(.swiper-pagination-bullet-active) {
+    background-color: #cfb691;
+  }
+}
+
+.navigation_button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  border: 1px solid $buttons_color;
+  border-radius: 50%;
+  color: $buttons_color;
+  transition: background-color 250ms ease, color 250ms ease, opacity 250ms ease;
+
+  &:not(:disabled):is(:hover, :focus-visible) {
+    background-color: $buttons_color;
+    color: $third_text_color;
+  }
+
+  &:disabled {
+    cursor: default;
+    opacity: 0.4;
+  }
+}
+
+.navigation_arrow,
+.navigation_arrow_prev {
+  display: block;
+  width: 12px;
+  height: 22px;
+  fill: currentColor;
+}
+
+.navigation_arrow_prev {
+  transform: rotate(180deg);
 }
 
 
@@ -56,6 +109,9 @@
 
 .img {
   margin-bottom: 16px;
+  object-fit: cover;
+  height: 180px;
+  border-radius: 4px
 }
 
 .book_text {

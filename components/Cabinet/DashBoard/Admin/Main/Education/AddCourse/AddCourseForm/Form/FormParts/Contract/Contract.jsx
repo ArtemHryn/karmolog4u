@@ -13,7 +13,7 @@ const Contract = () => {
       <div className={styles.info_wrapper}>
         <p className={styles.info}>Відкрити основний текст для редагування</p>
         <button type="button" className={styles.button} onClick={() => setOpenModal(true)}>
-          <svg viewBox="0 0 16 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <svg aria-label="Contract" viewBox="0 0 16 20" fill="none" xmlns="http://www.w3.org/2000/svg">
             <path
               fillRule="evenodd"
               clipRule="evenodd"

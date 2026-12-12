@@ -15,7 +15,7 @@ const HowIsGoingNailing = () => {
         <Video id={'PLuUtpIkhVY'} />
         <Video id={'xhtsBunobUs'} />
       </div>
-      <h2 className={`${styles.title} ${unbounded.className}`}>{t('additional_title')}</h2>
+      <h3 className={`${styles.title} ${unbounded.className}`}>{t('additional_title')}</h3>
       <div className={styles.topic_container2}>
         <Video id={'1elEAD1qJfA'} />
         <SeeMoreOnMyYouTube />

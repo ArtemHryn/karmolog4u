@@ -1,19 +1,21 @@
 'use client';
 
 import { useState } from 'react';
-import { useTranslations } from 'next-intl';
+import { useLocale, useTranslations } from 'next-intl';
+import { typografText } from '@/helper/typograf';
 
 import styles from './AboutCourse.module.scss';
 
 const TextContainer = ({ text }) => {
   const [showMore, setShowMore] = useState(false);
+  const locale = useLocale();
   const t = useTranslations('Education.karmologist_himself.about_course');
   return (
     <div className={styles.text_wrapper}>
       <div className={`${styles.text_container} ${showMore ? styles.text_container_more : ''}`}>
         {text.map((item, index) => (
           <p key={index} className={`${styles.text}`}>
-            {item}
+            {typografText(item, locale)}
           </p>
         ))}
       </div>

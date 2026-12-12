@@ -10,7 +10,7 @@ const Footer = ({ totalPage = 10, setCurrentPage, currentPage }) => {
   const next = (
     <div className={styles.next_prev_wrapper}>
       <span>Наступна</span>
-      <svg
+      <svg aria-label="Footer"
         viewBox="0 0 7 12"
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
@@ -27,7 +27,7 @@ const Footer = ({ totalPage = 10, setCurrentPage, currentPage }) => {
   );
   const prev = (
     <div className={styles.next_prev_wrapper}>
-      <svg
+      <svg aria-label="Footer"
         viewBox="0 0 7 12"
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
@@ -52,7 +52,7 @@ const Footer = ({ totalPage = 10, setCurrentPage, currentPage }) => {
   return (
     <div className={styles.footer}>
       <button onClick={() => setCurrentPage(1)} className={styles.to_first_page_button}>
-        <svg viewBox="0 0 11 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <svg aria-label="Footer" viewBox="0 0 11 10" fill="none" xmlns="http://www.w3.org/2000/svg">
           <path
             fillRule="evenodd"
             clipRule="evenodd"

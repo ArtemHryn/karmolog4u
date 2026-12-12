@@ -1,6 +1,6 @@
 const User = ({ styled }) => {
   return (
-    <svg
+    <svg aria-label="User"
       xmlns="http://www.w3.org/2000/svg"
       width="24"
       height="24"

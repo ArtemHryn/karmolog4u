@@ -1,6 +1,6 @@
-import Link from 'next/link';
+import Link from '@/i18n/navigation';
 import Image from 'next/image';
-import { useTranslations } from 'next-intl';
+import { useLocale, useTranslations } from 'next-intl';
 import Container from '@/components/Common/Container/Container';
 import Arrow from './Arrow/Arrow';
 import { open_Sans, unbounded } from '@/app/[locale]/layout';
@@ -11,6 +11,7 @@ import styles from './MyDream.module.scss';
 
 const MyDream = () => {
   const t = useTranslations('Main.MyDream');
+  const locale = useLocale();
   return (
     <Container styled={styles.section_container} styledSection={styles.section}>
       <div className={styles.spot} />
@@ -28,7 +29,7 @@ const MyDream = () => {
             src="/assets/images/studentsMob.webp"
             width={328}
             height={152}
-            alt="Студенти студії"
+            alt={locale === 'ru' ? 'Студенты студии' : 'Студенти студії'}
             className={styles.img}
           />
           <p className={styles.text_description}>{t('description')}</p>
@@ -42,7 +43,7 @@ const MyDream = () => {
             src="/assets/images/studentsTab.webp"
             width={261}
             height={281}
-            alt="Студенти студії"
+            alt={locale === 'ru' ? 'Студенты студии' : 'Студенти студії'}
             className={styles.imgTab}
           />
         </picture>

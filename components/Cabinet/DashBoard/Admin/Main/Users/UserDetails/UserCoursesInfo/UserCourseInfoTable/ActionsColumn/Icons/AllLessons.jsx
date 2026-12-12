@@ -1,6 +1,6 @@
 const AllLessons = () => {
   return (
-    <svg viewBox="0 0 18 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <svg aria-label="All Lessons" viewBox="0 0 18 16" fill="none" xmlns="http://www.w3.org/2000/svg">
       <path
         fillRule="evenodd"
         clipRule="evenodd"

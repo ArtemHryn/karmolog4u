@@ -1,6 +1,6 @@
 'use client';
 
-import { useRouter } from 'next/navigation';
+import { useRouter } from '@/i18n/navigation';
 import styles from './BackButton.module.scss';
 
 const BackButton = () => {
@@ -13,7 +13,7 @@ const BackButton = () => {
         className={styles.button}
         onClick={() => router.push('/')}
       >
-        <svg
+        <svg aria-label="Back Button"
           width="25"
           height="24"
           viewBox="0 0 25 24"

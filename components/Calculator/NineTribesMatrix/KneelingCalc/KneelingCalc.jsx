@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import Link from 'next/link';
+import Link from '@/i18n/navigation';
 import { useLocale, useTranslations } from 'next-intl';
 import { Dropdown } from 'primereact/dropdown';
 import TitleNoStyles from '@/components/Common/TitleNoStyles/TitleNoStyles';

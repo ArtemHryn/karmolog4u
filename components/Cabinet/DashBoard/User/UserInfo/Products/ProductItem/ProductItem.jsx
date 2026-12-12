@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import Image from 'next/image';
-import Link from 'next/link';
+import Link from '@/i18n/navigation';
 import Logo from '@/components/Common/Icons/Logo';
 
 import styles from './ProductItem.module.scss';

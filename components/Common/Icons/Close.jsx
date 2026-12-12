@@ -1,6 +1,6 @@
 const CLose = ({ styled }) => {
   return (
-    <svg
+    <svg aria-label="Close"
       xmlns="http://www.w3.org/2000/svg"
       width="24"
       height="24"

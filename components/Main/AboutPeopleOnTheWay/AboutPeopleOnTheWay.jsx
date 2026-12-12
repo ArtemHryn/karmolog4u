@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import Link from '@/i18n/navigation';
 import { getTranslations } from 'next-intl/server';
 import Container from '@/components/Common/Container/Container';
 import Instagram from '@/components/Common/SocialIcons/Instagram';

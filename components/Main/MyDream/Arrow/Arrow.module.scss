@@ -2,7 +2,7 @@
 
 .arrow {
   position: absolute;
-  top: 85%;
+  top: 100%;
   right: 9%;
   animation: pulse 3s infinite;
 
@@ -10,7 +10,6 @@
     display: none;
   }
 
-  @media all and (min-width: $min_desktop) {}
 }
 
 .arrow_tab {
@@ -18,8 +17,8 @@
   position: absolute;
 
   @media all and (min-width: $min_tablet) {
-    width: 180px;
-    height: 190px;
+    width: 175px;
+    height: 185px;
     display: block;
     top: 90%;
     right: 16%;
@@ -29,8 +28,8 @@
   @media all and (min-width: $min_desktop) {
     width: 240px;
     height: 190px;
-    top: 86%;
-    right: 25%;
+    top: 96%;
+    right: 35%;
   }
 }
 

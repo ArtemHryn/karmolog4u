@@ -3,7 +3,7 @@ import styles from "./Circles.module.scss";
 const Circles = () => {
   return (
     <>
-      <svg
+      <svg aria-label="Circles"
         xmlns="http://www.w3.org/2000/svg"
         viewBox="0 0 136 140"
         fill="none"
@@ -39,7 +39,7 @@ const Circles = () => {
           </filter>
         </defs>
       </svg>
-      <svg
+      <svg aria-label="Circles"
         xmlns="http://www.w3.org/2000/svg"
         viewBox="0 0 86 87"
         fill="none"

@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from 'react';
 import { useSession } from 'next-auth/react';
-import { usePathname } from 'next/navigation';
+import { usePathname } from '@/i18n/navigation';
 import Loader from '../../../Loader/Loader';
 import FilterList from '../FilterList/FilterList';
 import useUserInfo from '@/hooks/useUserInfo';

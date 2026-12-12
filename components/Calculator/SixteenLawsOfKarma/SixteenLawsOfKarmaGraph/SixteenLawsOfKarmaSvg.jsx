@@ -1,6 +1,6 @@
 const SixteenLawsOfKarmaSvg = ({ styled }) => {
   return (
-    <svg className={styled} viewBox="0 0 618 615" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <svg aria-label="Sixteen Laws Of Karma Svg" className={styled} viewBox="0 0 618 615" fill="none" xmlns="http://www.w3.org/2000/svg">
       <rect
         x="0.708646"
         y="-0.00109196"

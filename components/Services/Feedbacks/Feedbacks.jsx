@@ -9,7 +9,7 @@ const Feedbacks = ({ feedbacks, title }) => {
   const t = useTranslations('Services.feedbacks');
   return (
     <Container>
-      <h1 className={`${styles.title} ${unbounded.className}`}>{title ? title : t('title')}</h1>
+      <h2 className={`${styles.title} ${unbounded.className}`}>{title ? title : t('title')}</h2>
       <FeedbacksSlider feedbacks={feedbacks} />
     </Container>
   );

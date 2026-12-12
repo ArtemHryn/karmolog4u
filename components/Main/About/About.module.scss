@@ -129,6 +129,8 @@
   @media all and (min-width: $min_desktop) {
     transform: translateY(-20px);
     padding: 54px 40px;
+    min-height: 530px;
+    gap: 6px;
   }
 }
 
@@ -169,7 +171,7 @@
     display: flex;
     flex-direction: row;
     margin-bottom: 16px;
-    gap: 20px;
+    gap: 16px;
   }
 }
 
@@ -185,6 +187,7 @@
 
   border-radius: 30px;
   background-color: #000;
+  border: 1px solid $accent_v2;
 
   @media all and (min-width: $min_tablet) {
     width: 356px;
@@ -197,6 +200,7 @@
     width: 302px;
     height: 235px;
     padding: 56px 0px;
+
   }
 }
 
@@ -212,6 +216,7 @@
   @include fontRegular(16px, 400, 22.4px, $main_text_color, center);
   max-width: 240px;
   text-wrap: balance;
+
 }
 
 .about_us_fact1 {
@@ -235,7 +240,6 @@
 }
 
 .about_us_fact4 {
-  border: 1px solid $accent_v2;
   grid-area: 3 / 1 / 4 / 2;
   padding: 20px 0;
   justify-content: center;

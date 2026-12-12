@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import Link from '@/i18n/navigation';
 import { format, parseISO } from 'date-fns';
 import NoEvents from './NoEvents';
 import styles from './Events.module.scss';
@@ -10,7 +10,7 @@ const Events = ({ events }) => {
     <ul className={styles.list}>
       {events.map(({ dateStart, name }) => (
         <li key={dateStart} className={styles.list_item}>
-          <svg
+          <svg aria-label="Events"
             viewBox="0 0 18 18"
             fill="none"
             xmlns="http://www.w3.org/2000/svg"

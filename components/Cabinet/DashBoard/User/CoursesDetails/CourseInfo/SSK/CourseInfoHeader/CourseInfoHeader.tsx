@@ -7,8 +7,8 @@ import { CourseInfoHeaderProps } from '@/types/ssk_course';
 import { fetchCourseDetailsForUser } from '@/helper/platform/fetchCourseDetailsForUser';
 
 import styles from './CourseInfoHeader.module.scss';
-import Link from 'next/link';
-import { usePathname } from 'next/navigation';
+import Link from '@/i18n/navigation';
+import { usePathname } from '@/i18n/navigation';
 
 const CourseInfoHeader = ({ token, id }: CourseInfoHeaderProps) => {
   const pathName = usePathname();
@@ -28,7 +28,7 @@ const CourseInfoHeader = ({ token, id }: CourseInfoHeaderProps) => {
     <div>
       {showReturn && (
         <Link href={link} className={styles.link_back}>
-          <svg viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <svg aria-label="Course Info Header" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
             <path
               fillRule="evenodd"
               clipRule="evenodd"

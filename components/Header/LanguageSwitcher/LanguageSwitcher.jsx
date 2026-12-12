@@ -1,30 +1,22 @@
 'use client';
 
 import { useLocale } from 'next-intl';
+import { useSearchParams } from 'next/navigation';
+import { usePathname, useRouter } from '@/i18n/navigation';
 import styles from './LanguageSwitcher.module.scss';
-import { usePathname, useSearchParams, useRouter } from 'next/navigation';
 import TitleNoStyles from '@/components/Common/TitleNoStyles/TitleNoStyles';
 
 const LanguageSwitcher = () => {
   const locale = useLocale();
   const router = useRouter();
-  const pathName = usePathname();
+  const pathname = usePathname();
   const searchParams = useSearchParams();
 
-  // Очищуємо поточний URL від локалі
-  const cleanedPathname = pathName.replace(/^\/[a-z]{2}(\/|$)/, '/');
-
-  // Функція для створення нового URL з локаллю
-  const createLocaleLink = newLocale => {
-    const currentParams = new URLSearchParams(searchParams.toString());
-    return `/${newLocale}${cleanedPathname}?${currentParams.toString()}`;
-  };
-  // Функція для обробки перемикання мови
   const handleLanguageSwitch = event => {
     const newLocale = event.target.checked ? 'uk' : 'ru';
-    const newUrl = createLocaleLink(newLocale);
+    const query = searchParams.toString();
 
-    router.push(newUrl);
+    router.replace(`${pathname}${query ? `?${query}` : ''}`, { locale: newLocale });
   };
 
   return (

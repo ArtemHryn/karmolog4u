@@ -1,4 +1,4 @@
-import { useRouter } from 'next/navigation';
+import { useRouter } from '@/i18n/navigation';
 import { useForm, useFieldArray } from 'react-hook-form';
 import { open_Sans } from '@/app/[locale]//layout';
 

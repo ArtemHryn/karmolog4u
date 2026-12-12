@@ -84,7 +84,7 @@ const SelectedProductsInfo = ({
         <div className={styles.buttons_wrapper}>
           <button className={styles.button} onClick={() => setVisibleDialogToRestore(true)}>
             Повернути
-            <svg
+            <svg aria-label="Selected Products Info"
               width="20"
               height="17"
               viewBox="0 0 20 17"
@@ -101,7 +101,7 @@ const SelectedProductsInfo = ({
           </button>
           <button className={styles.button} onClick={() => setVisibleDialogToDelete(true)}>
             Видалити
-            <svg
+            <svg aria-label="Selected Products Info"
               width="20"
               height="20"
               viewBox="0 0 20 20"

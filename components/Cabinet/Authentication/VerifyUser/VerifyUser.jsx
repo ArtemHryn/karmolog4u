@@ -7,7 +7,7 @@ import { useEffect } from 'react';
 import styles from './VerifyUser.module.scss';
 import VerifyStatus from './VerifyStatus/VerifyStatus';
 import { useMutation } from '@tanstack/react-query';
-import { useRouter } from 'next/navigation';
+import { useRouter } from '@/i18n/navigation';
 
 const verifyUser = async token => {
   const res = await fetch(`${base_url}/auth/verify?token=${token}`, {

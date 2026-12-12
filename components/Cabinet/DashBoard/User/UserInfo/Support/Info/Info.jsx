@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import Link from '@/i18n/navigation';
 import { open_Sans } from '@/app/[locale]/layout';
 import styles from './Info.module.scss';
 import Telegram from './Icons/Telegram';

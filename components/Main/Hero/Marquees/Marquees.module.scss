@@ -3,7 +3,7 @@
 .marqueesContainer {
   position: absolute;
   max-width: 100vw;
-  bottom: 0%;
+  bottom: 1.5%;
   left: 0;
   z-index: 3;
 
@@ -24,6 +24,7 @@
   &_dark {
     @include fontRegular(14px, 400, 19.5px, $third_text_color);
     padding: 12px 10px;
+    text-transform: uppercase;
   }
 
   @media all and (min-width: $min_tablet) {
@@ -33,7 +34,6 @@
     &_dark {
       @include fontRegular(18px, 400, 25.2px, $third_text_color);
       padding: 18px 10px;
-      text-transform: uppercase;
     }
   }
 

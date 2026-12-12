@@ -1,7 +1,8 @@
 'use client';
 
 import { useEffect, useRef, useCallback } from 'react';
-import { useRouter, useSearchParams } from 'next/navigation';
+import { useSearchParams } from 'next/navigation';
+import { useRouter } from '@/i18n/navigation';
 import styles from './PromoModal.module.scss';
 import PromoModalForm from './PromoModalForm/PromoModalForm';
 import { useQueryClient } from '@tanstack/react-query';

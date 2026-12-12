@@ -2,7 +2,7 @@ import React from 'react';
 
 const Promocode = ({ styled }) => {
   return (
-    <svg viewBox="0 0 20 19" fill="none" xmlns="http://www.w3.org/2000/svg" className={styled}>
+    <svg aria-label="Promocode" viewBox="0 0 20 19" fill="none" xmlns="http://www.w3.org/2000/svg" className={styled}>
       <path
         fillRule="evenodd"
         clipRule="evenodd"

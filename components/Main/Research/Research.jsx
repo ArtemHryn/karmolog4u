@@ -1,5 +1,5 @@
 import Image from 'next/image';
-import { useTranslations } from 'next-intl';
+import { useLocale, useTranslations } from 'next-intl';
 import Container from '@/components/Common/Container/Container';
 import ResearchSlider from './ResearchSlider/ResearchSlider';
 import { unbounded } from '@/app/[locale]//layout';
@@ -8,10 +8,11 @@ import styles from './Research.module.scss';
 
 const Research = () => {
   const t = useTranslations('Main.Research');
+  const locale = useLocale();
   return (
     <Container styled={styles.container} styledSection={styles.section}>
       <div className={styles.spot} />
-      <h1 className={`${styles.header} ${unbounded.className}`}>{t('title')}</h1>
+      <h2 className={`${styles.header} ${unbounded.className}`}>{t('title')}</h2>
       <div className={styles.content_container}>
         <ul className={styles.description_container}>
           <li>
@@ -35,7 +36,7 @@ const Research = () => {
           src="/assets/images/research_arrow.svg"
           width={135}
           height={38}
-          alt="arrow"
+          alt={locale === 'ru' ? 'Стрелка' : 'Стрілка'}
           className={styles.arrow}
         />
       </div>

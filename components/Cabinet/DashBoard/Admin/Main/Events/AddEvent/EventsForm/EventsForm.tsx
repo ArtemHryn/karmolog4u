@@ -12,7 +12,7 @@ import { base_url, DRAFT } from '@/helper/consts';
 import SubmitButtons from './FormParts/SubmitButtons/SubmitButtons';
 import { useMutation } from '@tanstack/react-query';
 import { toast } from 'react-toastify';
-import { useRouter } from 'next/navigation';
+import { useRouter } from '@/i18n/navigation';
 import { useSession } from 'next-auth/react';
 import { EditEventType } from '@/types/events';
 

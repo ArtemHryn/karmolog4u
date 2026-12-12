@@ -24,7 +24,7 @@ const GuideAndBooksCheckboxes = ({
             }}
           />
           <label htmlFor="check-1">
-            <svg viewBox="0,0,50,50">
+            <svg aria-label="Guide And Books Checkboxes" viewBox="0,0,50,50">
               <path d="M5 30 L 20 45 L 45 5"></path>
             </svg>
           </label>
@@ -43,7 +43,7 @@ const GuideAndBooksCheckboxes = ({
             }}
           />
           <label htmlFor="check-2">
-            <svg viewBox="0,0,50,50">
+            <svg aria-label="Guide And Books Checkboxes" viewBox="0,0,50,50">
               <path d="M5 30 L 20 45 L 45 5"></path>
             </svg>
           </label>
@@ -62,7 +62,7 @@ const GuideAndBooksCheckboxes = ({
             }}
           />
           <label htmlFor="check-3">
-            <svg viewBox="0,0,50,50">
+            <svg aria-label="Guide And Books Checkboxes" viewBox="0,0,50,50">
               <path d="M5 30 L 20 45 L 45 5"></path>
             </svg>
           </label>

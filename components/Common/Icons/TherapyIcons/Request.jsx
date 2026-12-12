@@ -2,7 +2,7 @@ import React from 'react'
 
 function Request() {
   return (
-    <svg
+    <svg aria-label="Request"
       xmlns="http://www.w3.org/2000/svg"
       width="30"
       height="30"

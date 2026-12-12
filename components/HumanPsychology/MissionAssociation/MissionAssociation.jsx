@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import Link from '@/i18n/navigation';
 import { useTranslations } from 'next-intl';
 import TitleNoStyles from '@/components/Common/TitleNoStyles/TitleNoStyles';
 import Container from '@/components/Common/Container/Container';

@@ -1,5 +1,6 @@
 import { useEffect, useState, useRef } from 'react';
-import { useRouter, useSearchParams } from 'next/navigation';
+import { useSearchParams } from 'next/navigation';
+import { useRouter } from '@/i18n/navigation';
 import debounce from 'lodash.debounce';
 
 import styles from './Search.module.scss';
@@ -45,7 +46,7 @@ const Search = ({ search, setSearch }) => {
         className={styles.input}
         placeholder="Пошук"
       />
-      <svg
+      <svg aria-label="Search"
         viewBox="0 0 18 18"
         fill="none"
         xmlns="http://www.w3.org/2000/svg"

@@ -1,4 +1,4 @@
-import { usePathname, useRouter } from 'next/navigation';
+import { usePathname, useRouter } from '@/i18n/navigation';
 import { LessonItems } from '@/types/cons_adv_courses';
 
 import styles from './Lesson.module.scss';

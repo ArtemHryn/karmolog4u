@@ -1,5 +1,6 @@
 import { useEffect, useState, useCallback } from 'react';
-import { useRouter, useSearchParams } from 'next/navigation';
+import { useSearchParams } from 'next/navigation';
+import { useRouter } from '@/i18n/navigation';
 import debounce from 'lodash.debounce';
 
 import styles from './Search.module.scss';
@@ -43,7 +44,7 @@ const Search = ({ search, setSearch }) => {
         onClick={() => setShowInput(prev => !prev)}
         className={`${styles.show_button} ${showInput ? styles.show_button_show_input : ''}`}
       >
-        <svg viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <svg aria-label="Search" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
           <path
             fillRule="evenodd"
             clipRule="evenodd"

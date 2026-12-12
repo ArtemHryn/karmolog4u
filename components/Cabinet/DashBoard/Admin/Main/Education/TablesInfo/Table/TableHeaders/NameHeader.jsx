@@ -13,7 +13,7 @@ const NameHeader = ({ nameFilter, setNameFilter, title = 'Назва', setActive
           setNameFilter(prev => (prev === '1' ? '-1' : '1'));
         }}
       >
-        <svg
+        <svg aria-label="Name Header"
           viewBox="0 0 20 16"
           fill="none"
           xmlns="http://www.w3.org/2000/svg"

@@ -7,7 +7,7 @@ import { useForm, Controller, FormProvider } from 'react-hook-form';
 import styles from './ModalBuyForm.module.scss';
 import 'react-phone-input-2/lib/bootstrap.css';
 import Title from '@/components/Common/Title/Title';
-import Link from 'next/link';
+import Link from '@/i18n/navigation';
 import FormInput from './FormInput/FormInput';
 import { base_url } from '../../../helper/consts';
 import useSendDataToWayForPay from '../../../hooks/useSendDataToWayForPay';
@@ -119,7 +119,7 @@ const Form = ({ price, id }) => {
             onChange={e => setLicense(e.target.checked)}
           />
           <label htmlFor="license">
-            <svg viewBox="0,0,50,50">
+            <svg aria-label="Form" viewBox="0,0,50,50">
               <path d="M5 30 L 20 45 L 45 5"></path>
             </svg>
           </label>

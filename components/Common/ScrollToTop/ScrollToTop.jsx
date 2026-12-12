@@ -13,7 +13,7 @@ const ScrollToTop = () => {
 
   return showButton ? (
     <button onClick={smoothScrollToTop} className={styles.btn}>
-      <svg
+      <svg aria-label="Scroll To Top"
         xmlns="http://www.w3.org/2000/svg"
         viewBox="0 0 24 13"
         fill="none"

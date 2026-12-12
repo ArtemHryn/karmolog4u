@@ -1,5 +1,6 @@
-import Link from 'next/link';
-import { useParams, usePathname } from 'next/navigation';
+import Link from '@/i18n/navigation';
+import { useParams } from 'next/navigation';
+import { usePathname } from '@/i18n/navigation';
 import { useSession } from 'next-auth/react';
 import { AboutCourse } from '@/types/cons_adv_courses';
 import {

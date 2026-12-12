@@ -1,6 +1,6 @@
 "use client";
 
-import { usePathname } from "next/navigation";
+import { usePathname } from '@/i18n/navigation';
 import { Swiper, SwiperSlide } from "swiper/react";
 import NavLink from "./NavLink";
 

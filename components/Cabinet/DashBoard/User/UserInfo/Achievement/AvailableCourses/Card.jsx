@@ -1,7 +1,7 @@
 import Image from 'next/image';
 
 import styles from './AvailableCourses.module.scss';
-import Link from 'next/link';
+import Link from '@/i18n/navigation';
 
 const Card = ({ course }) => {
   const { name, mobImg, tableImg, about, link } = course;

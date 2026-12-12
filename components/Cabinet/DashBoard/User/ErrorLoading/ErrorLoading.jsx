@@ -9,7 +9,7 @@ const ErrorLoading = ({ title = defaultTitle, er = defaultError }) => {
   return (
     <div className={styles.wrapper}>
       <div>
-        <svg
+        <svg aria-label="Error Loading"
           width="36"
           height="36"
           viewBox="0 0 36 36"

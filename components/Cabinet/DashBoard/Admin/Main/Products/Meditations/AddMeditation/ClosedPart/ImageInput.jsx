@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import Image from 'next/image';
+import { useLocale } from 'next-intl';
 import { useFormContext } from 'react-hook-form';
 import { toast } from 'react-toastify';
 import styles from './ClosedPart.module.scss';
@@ -7,6 +8,7 @@ import styles from './ClosedPart.module.scss';
 const MAX_FILE_SIZE = 10 * 1024 * 1024;
 
 const ImageInput = () => {
+  const locale = useLocale();
   const [previewImage, setPreviewImage] = useState(null);
   const fileInputRef = useRef(null);
   const { register, setValue, getValues } = useFormContext();
@@ -38,11 +40,11 @@ const ImageInput = () => {
       Обкладинка
       {previewImage ? (
         <div className={`${styles.image_wrapper}`}>
-          <Image width={140} height={140} alt="cover" src={previewImage} className={styles.image} />
+          <Image width={140} height={140} alt={locale === 'ru' ? 'Обложка медитации' : 'Обкладинка медитації'} src={previewImage} className={styles.image} />
         </div>
       ) : (
         <div className={`${styles.image_wrapper} ${styles.no_image}`}>
-          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <svg aria-label="Image Input" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
             <path d="M13 11V6H11V11H6V13H11V18H13V13H18V11H13Z" fill="#2961E0" />
           </svg>
           <p className={styles.add_image_text}>Додати</p>

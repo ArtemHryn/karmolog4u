@@ -43,7 +43,12 @@ const Card = ({ card, index }) => {
           ))}
       </div>
       {card.img && (
-        <Image src="/assets/images/picture.webp" alt="picture" width={302} height={243} />
+        <Image
+          src="/assets/images/picture.webp"
+          alt={`${t('feedback')} ${index + 1}`}
+          width={302}
+          height={243}
+        />
       )}
     </article>
   );

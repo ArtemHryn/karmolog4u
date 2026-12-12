@@ -6,7 +6,7 @@ import { useForm, Controller, FormProvider } from 'react-hook-form';
 import { useLocale, useTranslations } from 'next-intl';
 import AsyncSelect from 'react-select/async';
 import Select from 'react-select';
-import Link from 'next/link';
+import Link from '@/i18n/navigation';
 import useSendDataToWayForPay from '../../../hooks/useSendDataToWayForPay';
 
 import Title from '@/components/Common/Title/Title';
@@ -197,7 +197,7 @@ const Form = ({ price, discount, id }) => {
             onChange={e => setLicense(e.target.checked)}
           />
           <label htmlFor="license">
-            <svg viewBox="0,0,50,50">
+            <svg aria-label="Form" viewBox="0,0,50,50">
               <path d="M5 30 L 20 45 L 45 5"></path>
             </svg>
           </label>

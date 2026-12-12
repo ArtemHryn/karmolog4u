@@ -4,7 +4,7 @@ import { useSession } from 'next-auth/react';
 import useUserInfo from '@/hooks/useUserInfo';
 import ProductItem from '../ProductItem/ProductItem';
 import styles from './Meditations.module.scss';
-import { usePathname } from 'next/navigation';
+import { usePathname } from '@/i18n/navigation';
 import Loader from '../../../Loader/Loader';
 import ErrorLoading from '../../../ErrorLoading/ErrorLoading';
 

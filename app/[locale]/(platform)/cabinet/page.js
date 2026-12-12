@@ -1,7 +1,7 @@
-import { redirect } from 'next/navigation';
+﻿import { localizedRedirect as redirect } from '@/i18n/serverNavigation';
 
-const Dialog = () => {
-  redirect('/cabinet/login');
+const Dialog = async () => {
+  await redirect('/cabinet/login');
 };
 
 export default Dialog;
