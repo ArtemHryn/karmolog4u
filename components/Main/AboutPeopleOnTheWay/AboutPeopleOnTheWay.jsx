@@ -34,8 +34,12 @@ async function getSocialSubscriptions() {
   }
 }
 
-const formatSubscriptions = value =>
-  Number(value).toLocaleString('uk-UA', { maximumFractionDigits: 1 });
+const formatSubscriptions = (value, fallback) => {
+  const count = Number(value);
+  const subscriptions = Number.isFinite(count) && count !== 0 ? count : fallback;
+
+  return subscriptions.toLocaleString('uk-UA', { maximumFractionDigits: 1 });
+};
 
 const AboutPeopleOnTheWay = async () => {
   const t = await getTranslations('Main.AboutPeopleOnTheWay');
@@ -45,6 +49,9 @@ const AboutPeopleOnTheWay = async () => {
     const subsInThousands = Math.ceil(subs / 100) / 10;
     return `${subsInThousands.toString().replace('.', ',')} ${t('count')}.`;
   };
+
+console.log(subscriptions);
+
 
   return (
     <Container>
@@ -59,7 +66,7 @@ const AboutPeopleOnTheWay = async () => {
             rel="noreferrer noopener"
           >
             <TikTok styled={styles.icon} />
-            {formatSubscriptions(subscriptions?.tik_tok_subs ?? 132.4)} {t('count')}.
+            {formatSubscriptions(subscriptions?.tik_tok_subs, 132.4)} {t('count')}.
           </Link>
         </li>
         <li>
@@ -70,7 +77,7 @@ const AboutPeopleOnTheWay = async () => {
             rel="noreferrer noopener"
           >
             <Instagram styled={styles.icon} />{' '}
-            {formatSubscriptions(subscriptions?.insta_subs ?? 39.8)} {t('count')}.
+            {formatSubscriptions(subscriptions?.insta_subs, 39.8)} {t('count')}.
           </Link>
         </li>
         <li>
@@ -92,7 +99,7 @@ const AboutPeopleOnTheWay = async () => {
             rel="noreferrer noopener"
           >
             <Telegram styled={styles.icon} />
-            {formatSubscriptions(subscriptions?.tg_subs ?? 4.4)} {t('count')}.
+            {formatSubscriptions(subscriptions?.tg_subs, 4.4)} {t('count')}.
           </Link>
         </li>
       </ul>
