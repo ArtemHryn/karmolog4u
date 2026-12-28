@@ -14,7 +14,7 @@ const YOUTUBE_SUB =
   'https://youtube.googleapis.com/youtube/v3/channels?part=statistics&id=UC2GVkvJoRHgeX6hYF9iuWKA&key=AIzaSyASnlbbidn7c9fl4YjaaOpsiI1PAOE1jAI';
 
 async function getYoutubeSub() {
-  const res = await fetch(YOUTUBE_SUB, { cache: 'no-store' });
+  const res = await fetch(YOUTUBE_SUB, { next: { revalidate: 600 } });
   if (!res.ok) {
     return '8,8 тис.';
   }
@@ -23,7 +23,7 @@ async function getYoutubeSub() {
 
 async function getSocialSubscriptions() {
   try {
-    const res = await fetch(`${base_url}/settings/subscriptions`, { cache: 'no-store' });
+    const res = await fetch(`${base_url}/settings/subscriptions`, { next: { revalidate: 600 } });
     if (!res.ok) return null;
 
     const result = await res.json();
@@ -45,8 +45,6 @@ const AboutPeopleOnTheWay = async () => {
     const subsInThousands = Math.ceil(subs / 100) / 10;
     return `${subsInThousands.toString().replace('.', ',')} ${t('count')}.`;
   };
-
-  console.log(subscriptions);
 
   return (
     <Container>
