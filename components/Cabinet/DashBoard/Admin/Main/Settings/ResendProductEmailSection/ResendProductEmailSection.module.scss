@@ -1,0 +1,81 @@
+@use '/styles/main.scss' as *;
+
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding: 24px;
+  border: 1px solid $p_border;
+  border-radius: 12px;
+  background: #fff;
+}
+
+.section_header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.section_title {
+  margin: 0;
+  @include fontRegular(20px, 600, 28px, $field_name_color);
+}
+
+.description {
+  margin: 6px 0 0;
+  @include fontRegular(14px, 400, 20px, $p_second_text_color);
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.button {
+  min-width: 140px;
+  min-height: 42px;
+  padding: 0 18px;
+  border: 1px solid $p_button_bg;
+  border-radius: 8px;
+  background: $p_button_bg;
+  cursor: pointer;
+  @include fontRegular(14px, 600, 20px, #fff);
+
+  &:hover:not(:disabled) {
+    background: $p_active_button;
+  }
+
+  &:disabled {
+    cursor: not-allowed;
+    opacity: 0.55;
+  }
+}
+
+@media (max-width: 600px) {
+  .section {
+    gap: 20px;
+    padding: 18px;
+  }
+
+  .fields {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .actions,
+  .button {
+    width: 100%;
+  }
+}

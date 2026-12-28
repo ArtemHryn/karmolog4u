@@ -1,0 +1,21 @@
+@use '/styles/main.scss' as *;
+
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  width: 100%;
+  padding: 24px;
+}
+
+.title {
+  margin: 0;
+  @include fontRegular(24px, 500, 36px, $field_name_color);
+}
+
+@media (max-width: 600px) {
+  .page {
+    gap: 16px;
+    padding: 16px;
+  }
+}

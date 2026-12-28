@@ -45,6 +45,7 @@ const UserPaymentTable = () => {
     enabled: !!token && !!id,
   });
 
+
   const productTypes: Record<ProductType, string> = {
     course: 'Курс',
     practice: 'Практика',

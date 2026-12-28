@@ -6,6 +6,7 @@ import Telegram from '@/components/Common/SocialIcons/Telegram';
 import TikTok from '@/components/Common/SocialIcons/TikTok';
 import YouTube from '@/components/Common/SocialIcons/YouTube';
 import { unbounded } from '@/app/[locale]//layout';
+import { base_url } from '@/helper/consts';
 
 import styles from './AboutPeopleOnTheWay.module.scss';
 
@@ -20,14 +21,32 @@ async function getYoutubeSub() {
   return res.json();
 }
 
+async function getSocialSubscriptions() {
+  try {
+    const res = await fetch(`${base_url}/settings/subscriptions`, { cache: 'no-store' });
+    if (!res.ok) return null;
+
+    const result = await res.json();
+    return result.data ?? result;
+  } catch (error) {
+    console.error('Failed to load social subscriptions:', error);
+    return null;
+  }
+}
+
+const formatSubscriptions = value =>
+  Number(value).toLocaleString('uk-UA', { maximumFractionDigits: 1 });
+
 const AboutPeopleOnTheWay = async () => {
   const t = await getTranslations('Main.AboutPeopleOnTheWay');
-  const data = await getYoutubeSub();
+  const [data, subscriptions] = await Promise.all([getYoutubeSub(), getSocialSubscriptions()]);
   const setYoutubeSubs = () => {
     const subs = data.items[0].statistics.subscriberCount;
     const subsInThousands = Math.ceil(subs / 100) / 10;
     return `${subsInThousands.toString().replace('.', ',')} ${t('count')}.`;
   };
+
+  console.log(subscriptions);
 
   return (
     <Container>
@@ -42,7 +61,7 @@ const AboutPeopleOnTheWay = async () => {
             rel="noreferrer noopener"
           >
             <TikTok styled={styles.icon} />
-            132,4 {t('count')}.
+            {formatSubscriptions(subscriptions?.tik_tok_subs ?? 132.4)} {t('count')}.
           </Link>
         </li>
         <li>
@@ -52,7 +71,8 @@ const AboutPeopleOnTheWay = async () => {
             target="_blank"
             rel="noreferrer noopener"
           >
-            <Instagram styled={styles.icon} /> 39,8 {t('count')}.
+            <Instagram styled={styles.icon} />{' '}
+            {formatSubscriptions(subscriptions?.insta_subs ?? 39.8)} {t('count')}.
           </Link>
         </li>
         <li>
@@ -74,7 +94,7 @@ const AboutPeopleOnTheWay = async () => {
             rel="noreferrer noopener"
           >
             <Telegram styled={styles.icon} />
-            4,4 {t('count')}.
+            {formatSubscriptions(subscriptions?.tg_subs ?? 4.4)} {t('count')}.
           </Link>
         </li>
       </ul>

@@ -4,6 +4,7 @@ export type ProductType = 'course' | 'practice' | 'Meditations' | 'Webinars' | '
 export interface PaymentsRow {
   status: PaymentStatus;
   id: string;
+  orderReference: string;
 }
 
 export type fetchedDataTypes = {

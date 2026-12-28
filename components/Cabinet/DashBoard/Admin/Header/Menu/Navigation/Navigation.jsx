@@ -10,6 +10,7 @@ import EventsIcon from './Icons/Events';
 import Users from './Icons/Users';
 
 import styles from './Navigation.module.scss';
+import Settings from './Icons/Settings';
 
 const nav = [
   { link: 'products', icon: Products, name: 'Авторські продукти' },
@@ -18,6 +19,7 @@ const nav = [
   { link: 'events', icon: EventsIcon, name: 'Події' },
   { link: 'promocode', icon: Promocode, name: 'Промокод' },
   { link: 'deleted', icon: Deleted, name: 'Видалене' },
+  { link: 'settings', icon: Settings, name: 'Налаштування' },
 ];
 
 const Navigation = ({ setShowMenu }) => {
